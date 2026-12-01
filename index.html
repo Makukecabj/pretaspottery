@@ -819,28 +819,6 @@
       display: block;
     }
 
-    .gallery-overlay {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(180deg, transparent 40%, rgba(22, 40, 31, 0.85) 100%);
-      display: flex;
-      align-items: flex-end;
-      padding: 20px;
-      opacity: 0;
-      transition: opacity .35s ease;
-    }
-
-    .gallery-item:hover .gallery-overlay {
-      opacity: 1;
-    }
-
-    .gallery-overlay span {
-      color: #F3EEE1;
-      font-size: 0.82rem;
-      font-weight: 600;
-      letter-spacing: 0.02em;
-    }
-
     .pricing {
       padding: 110px 0;
       background: var(--pine-dark);
@@ -1797,11 +1775,6 @@
         transform: none;
         box-shadow: inherit;
         z-index: auto;
-      }
-
-      .gallery-overlay {
-        opacity: 1;
-        background: linear-gradient(180deg, transparent 55%, rgba(22, 40, 31, 0.75) 100%);
       }
 
       .btn-gold:hover {
