@@ -33,7 +33,7 @@ window.__CONFIG = {
   },
   "social": {
     "instagram": "https://www.instagram.com/pretaspottery/",
-    "facebook": "",
+    "facebook": "https://www.facebook.com/profile.php?id=100090852243262",
     "tiktok": ""
   },
   "about": {
