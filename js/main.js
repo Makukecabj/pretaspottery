@@ -254,7 +254,12 @@ function render(c) {
         el('schema-json').textContent = JSON.stringify(c.schema_ld);
     }
 
-    el('nav-logo').textContent = b.name || b.short_name || '';
+    const navName = b.name || b.short_name || '';
+    const navShortName = b.short_name || navName;
+    const navLogo = el('nav-logo');
+    navLogo.innerHTML = `<span class="logo-full">${escapeHtml(navName)}</span><span class="logo-short">${escapeHtml(navShortName)}</span>`;
+    navLogo.setAttribute('aria-label', navName);
+    navLogo.setAttribute('title', navName);
     el('splash-logo').textContent = b.short_name || b.name || '';
     el('foot-logo').textContent = b.name || b.short_name || '';
     el('nav-cta').href = waLink;
@@ -498,14 +503,54 @@ function initInteractions() {
 
     const burger = document.getElementById('burger');
     const navLinks = document.getElementById('navLinks');
+    const navBackdrop = document.getElementById('nav-backdrop');
+    const navClose = document.getElementById('nav-close');
+
+    const setNav = (open) => {
+        navLinks.classList.toggle('open', open);
+        document.body.classList.toggle('nav-open', open);
+        burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+        burger.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+        if (navBackdrop) navBackdrop.setAttribute('aria-hidden', open ? 'false' : 'true');
+    };
+
     if (window._onBurgerClick) burger.removeEventListener('click', window._onBurgerClick);
-    window._onBurgerClick = () => navLinks.classList.toggle('open');
+    window._onBurgerClick = () => setNav(!navLinks.classList.contains('open'));
     burger.addEventListener('click', window._onBurgerClick);
+    burger.setAttribute('aria-expanded', navLinks.classList.contains('open') ? 'true' : 'false');
+
+    if (navClose) {
+        if (window._onNavCloseClick) navClose.removeEventListener('click', window._onNavCloseClick);
+        window._onNavCloseClick = () => setNav(false);
+        navClose.addEventListener('click', window._onNavCloseClick);
+    }
+
+    if (navBackdrop) {
+        if (window._onNavBackdropClick) navBackdrop.removeEventListener('click', window._onNavBackdropClick);
+        window._onNavBackdropClick = () => setNav(false);
+        navBackdrop.addEventListener('click', window._onNavBackdropClick);
+    }
+
     navLinks.querySelectorAll('a').forEach(a => {
-        if (window._onNavLinkClick) a.removeEventListener('click', window._onNavLinkClick);
-        window._onNavLinkClick = () => navLinks.classList.remove('open');
-        a.addEventListener('click', window._onNavLinkClick);
+        if (a._navCloseHandler) a.removeEventListener('click', a._navCloseHandler);
+        a._navCloseHandler = () => setNav(false);
+        a.addEventListener('click', a._navCloseHandler);
     });
+
+    if (window._onNavKeydown) document.removeEventListener('keydown', window._onNavKeydown);
+    window._onNavKeydown = (e) => {
+        if (e.key === 'Escape' && navLinks.classList.contains('open')) setNav(false);
+    };
+    document.addEventListener('keydown', window._onNavKeydown);
+
+    if (window._onNavResize) window.removeEventListener('resize', window._onNavResize);
+    window._onNavResize = () => {
+        if (window.innerWidth > 720) setNav(false);
+        document.querySelectorAll('.faq-item.open .faq-a').forEach(a => {
+            a.style.maxHeight = a.scrollHeight + 'px';
+        });
+    };
+    window.addEventListener('resize', window._onNavResize);
 
     document.querySelectorAll('.faq-item').forEach(item => {
         const q = item.querySelector('.faq-q');
