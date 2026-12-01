@@ -35,8 +35,8 @@ const I18N = {
         nav_pricing: "Precios",
         nav_faq: "Preguntas",
         nav_location: "Ubicación",
-        nav_cta: "Reservar",
-        hero_cta: "Reservar por WhatsApp",
+        nav_cta: "Consultar",
+        hero_cta: "Consultar por WhatsApp",
         hero_scroll: "Deslizá para conocernos",
         about_eyebrow: "Quiénes somos",
         amenities_eyebrow: "Comodidades",
@@ -50,13 +50,13 @@ const I18N = {
         loc_eyebrow: "Cómo llegar",
         loc_highlights_title: "Lo que hay cerca",
         loc_maps_btn: "Abrir en Google Maps",
-        contact_whatsapp_title: "Reservá por WhatsApp",
-        contact_whatsapp_desc: "Respondemos en el día. Contanos las fechas y cuántos son.",
+        contact_whatsapp_title: "Escribinos por WhatsApp",
+        contact_whatsapp_desc: "Respondemos en el día. Contanos qué pieza te interesa o qué querés encargar.",
         contact_whatsapp_btn: "Escribir por WhatsApp",
         contact_email_title: "Escribinos un email",
-        contact_email_desc: "Para consultas grupales, eventos o reservas de temporada completa.",
+        contact_email_desc: "Para pedidos personalizados, cursos o consultas generales.",
         foot_nav: "Navegación",
-        mobile_bar: "Reservar ahora",
+        mobile_bar: "Consultar por WhatsApp",
         lang_btn: "EN",
     },
     en: {
@@ -66,8 +66,8 @@ const I18N = {
         nav_pricing: "Pricing",
         nav_faq: "FAQ",
         nav_location: "Location",
-        nav_cta: "Book now",
-        hero_cta: "Book via WhatsApp",
+        nav_cta: "Inquire",
+        hero_cta: "Message on WhatsApp",
         hero_scroll: "Scroll to know us",
         about_eyebrow: "About us",
         amenities_eyebrow: "Amenities",
@@ -81,13 +81,13 @@ const I18N = {
         loc_eyebrow: "How to get here",
         loc_highlights_title: "What's nearby",
         loc_maps_btn: "Open in Google Maps",
-        contact_whatsapp_title: "Book via WhatsApp",
-        contact_whatsapp_desc: "We reply the same day. Tell us the dates and how many guests.",
+        contact_whatsapp_title: "Message us on WhatsApp",
+        contact_whatsapp_desc: "We reply the same day. Tell us which piece you're interested in or what you'd like to order.",
         contact_whatsapp_btn: "Write on WhatsApp",
         contact_email_title: "Send us an email",
-        contact_email_desc: "For group inquiries, events, or full-season bookings.",
+        contact_email_desc: "For custom orders, courses, or general inquiries.",
         foot_nav: "Navigation",
-        mobile_bar: "Book now",
+        mobile_bar: "Message on WhatsApp",
         lang_btn: "ES",
     }
 };
@@ -220,8 +220,8 @@ function render(c) {
     const ft = lc.footer || {};
     const waName = b.short_name || b.name || '';
     const waMsg = currentLang === 'en'
-        ? encodeURIComponent(`Hi ${waName}! I'd like to check availability for accommodation.`)
-        : encodeURIComponent(`Hola ${waName}! Quería consultar disponibilidad para hospedarme.`);
+        ? encodeURIComponent(`Hi ${waName}! I'd like to ask about your ceramic pieces.`)
+        : encodeURIComponent(`Hola ${waName}! Quería consultar por tus piezas de cerámica.`);
     let waLink = '#';
     if (con.whatsapp) {
         if (/^https?:\/\//.test(con.whatsapp)) {
