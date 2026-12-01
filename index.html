@@ -4,6 +4,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('pretas_template'); } catch (e) { }
+      document.documentElement.setAttribute('data-template', (t === 'B' || t === 'C') ? t : 'A');
+    })();
+  </script>
   <title id="meta-title">Pretas Pottery cerámica artesanal</title>
   <meta name="description" id="meta-description" content="Decoraciones y regalitos hechos a mano en cerámica.">
   <link rel="canonical" href="https://pretaspottery.vercel.app/">
@@ -27,9 +34,9 @@
   <meta name="twitter:image" id="twitter-image" content="https://pretaspottery.vercel.app/fotos/foto-01.jpg">
 
   <link rel="icon" id="favicon-link"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%2316281F'/%3E%3Cpath d='M30 25 L30 75 M70 25 L70 75 M30 50 L70 50' stroke='%23D9A441' stroke-width='7' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2316281F'/%3E%3Cpath d='M26 72V30h11a10 10 0 0 1 0 20H26M54 72V30h11a10 10 0 0 1 0 20H54' fill='none' stroke='%23D9A441' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
   <link rel="apple-touch-icon"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%2316281F'/%3E%3Cpath d='M30 25 L30 75 M70 25 L70 75 M30 50 L70 50' stroke='%23D9A441' stroke-width='7' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2316281F'/%3E%3Cpath d='M26 72V30h11a10 10 0 0 1 0 20H26M54 72V30h11a10 10 0 0 1 0 20H54' fill='none' stroke='%23D9A441' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -2321,6 +2328,441 @@
       }
     }
 
+    /* ============================================================
+       DISEÑOS / TEMPLATES
+       ============================================================ */
+    [data-template="A"] {
+      --pine-dark: #16281F;
+      --pine: #1F3D2E;
+      --sea-dusk: #2C4A52;
+      --gold: #D9A441;
+      --gold-soft: #E7C077;
+      --paper: #F3EEE1;
+      --paper-warm: #EFE6D3;
+      --ink: #1B211D;
+      --ink-soft: #5C6660;
+      --line: rgba(22, 40, 31, 0.14);
+      --radius: 18px;
+      --shadow: 0 20px 50px -20px rgba(22, 40, 31, 0.35);
+      --card-bg: var(--paper);
+      --section-alt-bg: var(--paper-warm);
+      --header-scrolled-bg: rgba(243, 238, 225, 0.92);
+      --header-scrolled-shadow: 0 8px 24px -12px rgba(22, 40, 31, 0.18);
+    }
+
+    [data-template="B"] {
+      --pine-dark: #1C1917;
+      --pine: #292524;
+      --sea-dusk: #3F3A36;
+      --gold: #C2410C;
+      --gold-soft: #FB923C;
+      --paper: #FAF7F2;
+      --paper-warm: #F3EDE4;
+      --ink: #1C1917;
+      --ink-soft: #6B6560;
+      --line: rgba(28, 25, 23, 0.13);
+      --radius: 10px;
+      --shadow: 0 20px 50px -24px rgba(28, 25, 23, 0.38);
+      --card-bg: #FFFFFF;
+      --section-alt-bg: #F3EDE4;
+      --header-scrolled-bg: rgba(250, 247, 242, 0.94);
+      --header-scrolled-shadow: 0 8px 24px -14px rgba(28, 25, 23, 0.22);
+    }
+
+    [data-template="C"] {
+      --pine-dark: #3A2A20;
+      --pine: #4B382A;
+      --sea-dusk: #6B4F3A;
+      --gold: #9A3412;
+      --gold-soft: #E7B36A;
+      --paper: #F7F0E4;
+      --paper-warm: #EFE2CF;
+      --ink: #33261C;
+      --ink-soft: #7A6653;
+      --line: rgba(58, 42, 32, 0.16);
+      --radius: 24px;
+      --shadow: 0 22px 50px -22px rgba(58, 42, 32, 0.35);
+      --card-bg: #FBF6EC;
+      --section-alt-bg: #EFE2CF;
+      --header-scrolled-bg: rgba(247, 240, 228, 0.94);
+      --header-scrolled-shadow: 0 8px 24px -14px rgba(58, 42, 32, 0.2);
+    }
+
+    [data-template="B"][data-theme="dark"] {
+      --paper: #121110;
+      --paper-warm: #1A1817;
+      --ink: #F5F1EB;
+      --ink-soft: #A8A29E;
+      --line: rgba(245, 241, 235, 0.12);
+      --card-bg: #1A1817;
+      --section-alt-bg: #161412;
+      --header-scrolled-bg: rgba(18, 17, 16, 0.92);
+    }
+
+    [data-template="C"][data-theme="dark"] {
+      --paper: #17120E;
+      --paper-warm: #211913;
+      --ink: #F3E9DC;
+      --ink-soft: #B8A793;
+      --line: rgba(243, 233, 220, 0.12);
+      --card-bg: #211913;
+      --section-alt-bg: #1C150F;
+      --header-scrolled-bg: rgba(23, 18, 14, 0.92);
+    }
+
+    [data-template="B"] h1,
+    [data-template="B"] h2,
+    [data-template="B"] h3,
+    [data-template="B"] .display,
+    [data-template="B"] .faq-q,
+    [data-template="B"] .seal .amount,
+    [data-template="B"] .loc-info h3 {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    [data-template="B"] .hero-content h1 {
+      font-weight: 800;
+    }
+
+    [data-template="B"] .hero-content h1 em {
+      font-style: normal;
+      color: var(--gold-soft);
+    }
+
+    [data-template="B"] .btn,
+    [data-template="B"] .lang-btn,
+    [data-template="B"] .tag-card {
+      border-radius: 8px;
+    }
+
+    [data-template="B"] .seal {
+      border-style: solid;
+      border-radius: 16px;
+      transform: none;
+    }
+
+    [data-template="B"] .hero-overlay {
+      background: linear-gradient(180deg, rgba(28, 25, 23, 0.78) 0%, rgba(28, 25, 23, 0.34) 45%, rgba(28, 25, 23, 0.88) 100%);
+    }
+
+    [data-template="B"] .map-embed .map-overlay {
+      background: linear-gradient(135deg, rgba(28, 25, 23, 0.55) 0%, transparent 60%);
+    }
+
+    [data-template="C"] .tag-card {
+      border-radius: 22px;
+    }
+
+    [data-template="C"] .hero-content h1 em {
+      color: var(--gold-soft);
+    }
+
+    [data-template="C"] .hero-overlay {
+      background: linear-gradient(180deg, rgba(58, 42, 32, 0.76) 0%, rgba(58, 42, 32, 0.34) 45%, rgba(58, 42, 32, 0.88) 100%);
+    }
+
+    [data-template="C"] .map-embed .map-overlay {
+      background: linear-gradient(135deg, rgba(58, 42, 32, 0.55) 0%, transparent 60%);
+    }
+
+    .tpl-fab {
+      position: fixed;
+      left: 24px;
+      bottom: 26px;
+      z-index: 98;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--card-bg);
+      color: var(--ink);
+      font-family: 'Manrope', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 800;
+      line-height: 1;
+      box-shadow: 0 12px 30px -14px rgba(0, 0, 0, 0.45);
+      cursor: pointer;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+
+    .tpl-fab:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 18px 36px -14px rgba(0, 0, 0, 0.5);
+    }
+
+    .tpl-fab svg {
+      width: 16px;
+      height: 16px;
+      color: var(--gold);
+      flex-shrink: 0;
+    }
+
+    body.tpl-open {
+      overflow: hidden;
+    }
+
+    .tpl-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 500;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: rgba(8, 12, 9, 0.72);
+      backdrop-filter: blur(5px);
+      -webkit-backdrop-filter: blur(5px);
+    }
+
+    .tpl-modal[hidden] {
+      display: none;
+    }
+
+    .tpl-dialog {
+      position: relative;
+      width: min(980px, 100%);
+      max-height: min(90vh, 880px);
+      overflow-y: auto;
+      background: var(--paper);
+      color: var(--ink);
+      border-radius: 28px;
+      padding: clamp(24px, 4vw, 40px);
+      box-shadow: 0 40px 100px -30px rgba(0, 0, 0, 0.6);
+    }
+
+    .tpl-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid var(--line);
+      background: var(--card-bg);
+      color: var(--ink);
+      font-size: 1.4rem;
+      line-height: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .tpl-dialog h2 {
+      font-size: clamp(1.6rem, 3vw, 2.1rem);
+      font-weight: 400;
+      color: var(--ink);
+      margin-bottom: 6px;
+      padding-right: 44px;
+    }
+
+    .tpl-dialog .tpl-intro {
+      color: var(--ink-soft);
+      font-size: 0.95rem;
+      margin-bottom: 24px;
+      max-width: 620px;
+    }
+
+    .tpl-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .tpl-card {
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+      width: 100%;
+      background: var(--card-bg);
+      border: 1.5px solid var(--line);
+      border-radius: 18px;
+      padding: 12px;
+      color: var(--ink);
+      font-family: inherit;
+      cursor: pointer;
+      transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+    }
+
+    .tpl-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--gold);
+      box-shadow: var(--shadow);
+    }
+
+    .tpl-card.is-active {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(217, 164, 65, 0.22);
+      box-shadow: 0 0 0 3px color-mix(in srgb, var(--gold) 24%, transparent);
+    }
+
+    .tpl-preview {
+      display: block;
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      margin-bottom: 12px;
+    }
+
+    .tpl-prev-nav {
+      display: block;
+      height: 20px;
+      background: var(--pine-dark);
+    }
+
+    .tpl-prev-hero {
+      display: block;
+      background: linear-gradient(160deg, var(--pine), var(--pine-dark));
+      padding: 14px 12px 16px;
+    }
+
+    .tpl-prev-hero i {
+      display: block;
+      height: 5px;
+      border-radius: 3px;
+      background: var(--gold-soft);
+      margin-bottom: 6px;
+    }
+
+    .tpl-prev-hero i:first-child {
+      width: 46%;
+      background: var(--paper);
+      opacity: 0.85;
+    }
+
+    .tpl-prev-hero i:nth-child(2) {
+      width: 70%;
+      height: 9px;
+    }
+
+    .tpl-prev-hero b {
+      display: block;
+      width: 42%;
+      height: 12px;
+      border-radius: 999px;
+      background: var(--gold);
+      margin-top: 8px;
+    }
+
+    .tpl-prev-grid {
+      display: flex;
+      gap: 5px;
+      padding: 10px;
+      background: var(--paper);
+    }
+
+    .tpl-prev-grid span {
+      flex: 1;
+      height: 26px;
+      border-radius: 5px;
+      background: var(--card-bg);
+      border: 1px solid var(--line);
+    }
+
+    .tpl-info {
+      display: block;
+      padding: 0 4px 4px;
+    }
+
+    .tpl-name {
+      display: block;
+      font-family: 'Manrope', sans-serif;
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 2px;
+    }
+
+    .tpl-desc {
+      display: block;
+      font-size: 0.8rem;
+      line-height: 1.45;
+      color: var(--ink-soft);
+      margin-bottom: 10px;
+    }
+
+    .tpl-pick {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-family: 'Manrope', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--gold);
+    }
+
+    .tpl-card.is-active .tpl-pick {
+      color: var(--gold);
+    }
+
+    .foot-design-link {
+      display: block;
+      background: none;
+      border: none;
+      padding: 0;
+      margin: 0 0 9px;
+      font-family: inherit;
+      font-size: 0.86rem;
+      color: rgba(243, 238, 225, 0.72);
+      text-align: left;
+      cursor: pointer;
+      transition: color .2s;
+    }
+
+    .foot-design-link:hover {
+      color: var(--gold-soft);
+    }
+
+    @media (max-width: 900px) {
+      .tpl-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .tpl-card {
+        display: grid;
+        grid-template-columns: 128px 1fr;
+        gap: 14px;
+        align-items: center;
+      }
+
+      .tpl-preview {
+        margin-bottom: 0;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .tpl-fab {
+        left: 14px;
+        bottom: calc(84px + env(safe-area-inset-bottom));
+        padding: 10px 14px;
+        font-size: 0.75rem;
+      }
+
+      .tpl-dialog {
+        border-radius: 22px;
+        padding: 22px 18px;
+      }
+
+      .tpl-card {
+        grid-template-columns: 96px 1fr;
+        gap: 12px;
+      }
+
+      .tpl-prev-hero {
+        padding: 10px 10px 12px;
+      }
+
+      .tpl-prev-grid span {
+        height: 20px;
+      }
+    }
+
     @media (prefers-reduced-motion: reduce) {
 
       .wa-float,
@@ -2519,6 +2961,7 @@
             <a href="#galeria">Galería</a>
             <a href="#precios">Precios</a>
             <a href="#ubicacion">Ubicación</a>
+            <button type="button" class="foot-design-link" data-open-templates>Cambiar diseño</button>
           </div>
         </div>
       </div>
@@ -2554,8 +2997,65 @@
     </a>
   </div>
 
+  <button type="button" class="tpl-fab" id="tpl-fab" aria-haspopup="dialog" aria-controls="tpl-modal" aria-expanded="false">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+      <path d="M12 3a9 9 0 1 0 0 18h1.2a2.3 2.3 0 0 0 1.9-3.6 2.3 2.3 0 0 1 1.9-3.6H19a2 2 0 0 0 2-2 9 9 0 0 0-9-8.8z" />
+      <circle cx="7.4" cy="10.4" r="1" />
+      <circle cx="11.4" cy="7.2" r="1" />
+      <circle cx="16" cy="9.4" r="1" />
+    </svg>
+    <span>Diseño</span>
+  </button>
+
+  <div class="tpl-modal" id="tpl-modal" hidden>
+    <div class="tpl-dialog" role="dialog" aria-modal="true" aria-labelledby="tpl-title">
+      <button type="button" class="tpl-close" id="tpl-close" aria-label="Cerrar">&times;</button>
+      <h2 id="tpl-title">Elegí el diseño del sitio</h2>
+      <p class="tpl-intro">Probá los 3 estilos y quedate con el que más te guste. Después podés cambiarlo cuando quieras desde el botón <strong>Diseño</strong>.</p>
+      <div class="tpl-grid">
+        <button type="button" class="tpl-card" data-tpl="A" aria-pressed="false">
+          <span class="tpl-preview" data-template="A" aria-hidden="true">
+            <span class="tpl-prev-nav"></span>
+            <span class="tpl-prev-hero"><i></i><i></i><b></b></span>
+            <span class="tpl-prev-grid"><span></span><span></span><span></span></span>
+          </span>
+          <span class="tpl-info">
+            <span class="tpl-name">Elegante</span>
+            <span class="tpl-desc">Verde profundo y dorado, con tipografía serif.</span>
+            <span class="tpl-pick">Elegir este</span>
+          </span>
+        </button>
+        <button type="button" class="tpl-card" data-tpl="B" aria-pressed="false">
+          <span class="tpl-preview" data-template="B" aria-hidden="true">
+            <span class="tpl-prev-nav"></span>
+            <span class="tpl-prev-hero"><i></i><i></i><b></b></span>
+            <span class="tpl-prev-grid"><span></span><span></span><span></span></span>
+          </span>
+          <span class="tpl-info">
+            <span class="tpl-name">Moderno</span>
+            <span class="tpl-desc">Claro y luminoso, con terracota y líneas rectas.</span>
+            <span class="tpl-pick">Elegir este</span>
+          </span>
+        </button>
+        <button type="button" class="tpl-card" data-tpl="C" aria-pressed="false">
+          <span class="tpl-preview" data-template="C" aria-hidden="true">
+            <span class="tpl-prev-nav"></span>
+            <span class="tpl-prev-hero"><i></i><i></i><b></b></span>
+            <span class="tpl-prev-grid"><span></span><span></span><span></span></span>
+          </span>
+          <span class="tpl-info">
+            <span class="tpl-name">Rústico</span>
+            <span class="tpl-desc">Tonos arcilla y formas suaves, bien cálido.</span>
+            <span class="tpl-pick">Elegir este</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+
   <script src="config-data.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/templates.js"></script>
 </body>
 
 </html>
