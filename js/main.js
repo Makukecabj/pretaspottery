@@ -23,71 +23,75 @@ const ICONS = {
     trust: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>',
     star: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>',
     pin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8Z"/><circle cx="12" cy="10" r="3"/></svg>',
+    clay: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 21h10a4 4 0 0 0 4-4v-1H3v1a4 4 0 0 0 4 4Z"/><path d="M5 16c0-3 2-5 7-5s7 2 7 5"/><path d="M12 8V6M10 6h4"/></svg>',
+    wheel: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4v3M12 17v3M4 12h3M17 12h3"/></svg>',
+    kiln: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 15c0-2 1-3 2-4M12 15c0-3 1-4 2-5M16 15c0-2 1-3 2-4"/></svg>',
+    gift: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="8" width="18" height="13" rx="1"/><path d="M3 12h18M12 8v13M12 8S10 3 7.5 4.5 9 8 12 8ZM12 8s2-5 4.5-3.5S15 8 12 8Z"/></svg>',
 };
 
 const TRUST_ICONS = [ICONS.pin, ICONS.star, ICONS.trust];
 
 const I18N = {
     es: {
-        nav_about: "Quiénes somos",
-        nav_amenities: "Comodidades",
+        nav_about: "Nuestra historia",
+        nav_amenities: "Qué ofrecemos",
         nav_gallery: "Galería",
         nav_pricing: "Precios",
         nav_faq: "Preguntas",
         nav_location: "Ubicación",
-        nav_cta: "Reservar",
-        hero_cta: "Reservar por WhatsApp",
-        hero_scroll: "Deslizá para conocernos",
-        about_eyebrow: "Quiénes somos",
-        amenities_eyebrow: "Comodidades",
-        amenities_title: "Todo lo que necesitás, a mano.",
-        amenities_wifi_label: "WiFi",
-        amenities_wifi_desc: "WiFi gratis en todo el lugar.",
+        nav_cta: "Consultar",
+        hero_cta: "Consultar por WhatsApp",
+        hero_scroll: "Deslizá para conocer",
+        about_eyebrow: "Nuestra historia",
+        amenities_eyebrow: "Qué ofrecemos",
+        amenities_title: "Decoraciones y cursos",
+        amenities_wifi_label: "Arcilla",
+        amenities_wifi_desc: "Trabajamos con arcilla de alta calidad.",
         gallery_eyebrow: "Galería",
-        gallery_title_prefix: "Conocé cada rincón",
+        gallery_title_prefix: "Conocé cada pieza",
         faq_eyebrow: "Preguntas frecuentes",
         faq_title: "Lo que más nos preguntan",
         loc_eyebrow: "Cómo llegar",
-        loc_highlights_title: "Lo que hay cerca",
-        loc_maps_btn: "Abrir en Google Maps",
-        contact_whatsapp_title: "Reservá por WhatsApp",
-        contact_whatsapp_desc: "Respondemos en el día. Contanos las fechas y cuántos son.",
+        loc_highlights_title: "Talleres cerca",
+        loc_maps_btn: "Ver en Google Maps",
+        contact_whatsapp_title: "Consultar taller",
+        contact_whatsapp_desc: "Respondemos en el día. Contanos qué buscás: una pieza o un curso.",
         contact_whatsapp_btn: "Escribir por WhatsApp",
         contact_email_title: "Escribinos un email",
-        contact_email_desc: "Para consultas grupales, eventos o reservas de temporada completa.",
+        contact_email_desc: "Para consultas grupales, eventos o cursos completos.",
         foot_nav: "Navegación",
-        mobile_bar: "Reservar ahora",
+        mobile_bar: "Consultar taller",
         lang_btn: "EN",
     },
     en: {
         nav_about: "About us",
-        nav_amenities: "Amenities",
+        nav_amenities: "What we offer",
         nav_gallery: "Gallery",
         nav_pricing: "Pricing",
         nav_faq: "FAQ",
         nav_location: "Location",
-        nav_cta: "Book now",
-        hero_cta: "Book via WhatsApp",
-        hero_scroll: "Scroll to know us",
-        about_eyebrow: "About us",
-        amenities_eyebrow: "Amenities",
-        amenities_title: "Everything you need, at hand.",
-        amenities_wifi_label: "WiFi",
-        amenities_wifi_desc: "Free WiFi throughout the property.",
+        nav_cta: "Inquire",
+        hero_cta: "Inquire via WhatsApp",
+        hero_scroll: "Scroll to learn more",
+        about_eyebrow: "Our story",
+        amenities_eyebrow: "What we offer",
+        amenities_title: "Decorations and courses",
+        amenities_wifi_label: "Clay",
+        amenities_wifi_desc: "We work with high-quality clay.",
         gallery_eyebrow: "Gallery",
-        gallery_title_prefix: "Explore every corner",
+        gallery_title_prefix: "Explore every piece",
         faq_eyebrow: "Frequently asked questions",
         faq_title: "What people ask us the most",
         loc_eyebrow: "How to get here",
-        loc_highlights_title: "What's nearby",
+        loc_highlights_title: "Nearby workshops",
         loc_maps_btn: "Open in Google Maps",
-        contact_whatsapp_title: "Book via WhatsApp",
-        contact_whatsapp_desc: "We reply the same day. Tell us the dates and how many guests.",
+        contact_whatsapp_title: "Inquire workshop",
+        contact_whatsapp_desc: "We reply the same day. Tell us what you're looking for: a piece or a course.",
         contact_whatsapp_btn: "Write on WhatsApp",
         contact_email_title: "Send us an email",
-        contact_email_desc: "For group inquiries, events, or full-season bookings.",
+        contact_email_desc: "For group inquiries, events, or full courses.",
         foot_nav: "Navigation",
-        mobile_bar: "Book now",
+        mobile_bar: "Inquire workshop",
         lang_btn: "ES",
     }
 };
@@ -220,8 +224,8 @@ function render(c) {
     const ft = lc.footer || {};
     const waName = b.short_name || b.name || '';
     const waMsg = currentLang === 'en'
-        ? encodeURIComponent(`Hi ${waName}! I'd like to check availability for accommodation.`)
-        : encodeURIComponent(`Hola ${waName}! Quería consultar disponibilidad para hospedarme.`);
+        ? encodeURIComponent(`Hi ${waName}! I'd like to inquire about your ceramic pieces and courses.`)
+        : encodeURIComponent(`Hola ${waName}! Quería consultar por las piezas de cerámica y los cursos.`);
     let waLink = '#';
     if (con.whatsapp) {
         if (/^https?:\/\//.test(con.whatsapp)) {
@@ -352,11 +356,11 @@ function render(c) {
     }
 
     const faqItems = (lc.faq && lc.faq.length) ? lc.faq : [
-        { question: currentLang === 'en' ? 'Is there WiFi?' : '¿Hay WiFi?', answer: currentLang === 'en' ? 'Yes, free WiFi throughout the hostel.' : 'Sí, WiFi gratis en todo el hostel.' },
-        { question: currentLang === 'en' ? 'Is there parking?' : '¿Tienen estacionamiento?', answer: currentLang === 'en' ? 'Yes, free parking on-site.' : 'Sí, estacionamiento gratuito en el lugar.' },
-        { question: currentLang === 'en' ? 'Is there air conditioning?' : '¿Hay aire acondicionado?', answer: currentLang === 'en' ? 'Yes, you\'ll be comfortable in any season.' : 'Sí, en verano estás fresquito sin problema.' },
-        { question: currentLang === 'en' ? 'How do I book?' : '¿Cómo reservo?', answer: currentLang === 'en' ? 'Message us on WhatsApp and we\'ll confirm right away.' : 'Escribinos por WhatsApp y te confirmamos al toque.' },
-        { question: currentLang === 'en' ? 'What\'s included in the price?' : '¿Qué incluye el precio?', answer: currentLang === 'en' ? 'WiFi, towels, and bed linens.' : 'WiFi, toallas y ropa de cama.' }
+        { question: currentLang === 'en' ? 'What do you make?' : '¿Qué hacen?', answer: currentLang === 'en' ? 'Handmade ceramic decorations and souvenirs.' : 'Decoraciones y regalitos hechos a mano en cerámica.' },
+        { question: currentLang === 'en' ? 'Do you teach courses?' : '¿Dan cursos?', answer: currentLang === 'en' ? 'Yes, for all levels: molding, wheel-throwing and decoration.' : 'Sí, para todos los niveles: modelado, torneado y decoración.' },
+        { question: currentLang === 'en' ? 'Do you make custom pieces?' : '¿Hacen piezas personalizadas?', answer: currentLang === 'en' ? 'Yes, tell us your idea and we will make it.' : 'Sí, contanos tu idea y la hacemos.' },
+        { question: currentLang === 'en' ? 'How do I inquire?' : '¿Cómo consulto?', answer: currentLang === 'en' ? 'Message us on WhatsApp and we will reply right away.' : 'Escribinos por WhatsApp y te respondemos al toque.' },
+        { question: currentLang === 'en' ? 'Where are you located?' : '¿Dónde están?', answer: currentLang === 'en' ? 'In Ayacucho, Mendoza.' : 'En Ayacucho, Mendoza.' }
     ];
     el('faq-list').innerHTML = faqItems.map(f =>
         `<div class="faq-item"><button class="faq-q"><span>${escapeHtml(f.question)}</span><span class="plus">+</span></button><div class="faq-a"><p>${escapeHtml(f.answer)}</p></div></div>`
@@ -379,7 +383,7 @@ function render(c) {
 
     const mapQuery = loc.map_query || '';
     const isCoast = /costa|mar|playa|beach/i.test(b.name + ' ' + (loc.district || '') + ' ' + (loc.city || ''));
-    const locTitleSuffix = isCoast ? (currentLang === 'en' ? ', steps from the beach' : ', a metros de las playas') : (currentLang === 'en' ? ', close to everything' : ', cerca de todo');
+    const locTitleSuffix = isCoast ? (currentLang === 'en' ? ', steps from the beach' : ', a metros de las playas') : (currentLang === 'en' ? ', our workshop' : ', nuestro taller');
     el('loc-eyebrow').textContent = t('loc_eyebrow');
     el('loc-title').textContent = `${loc.district || loc.city || ''}${locTitleSuffix}`.trim();
     el('loc-address').textContent = `${loc.address || ''}, ${loc.city || ''}`;

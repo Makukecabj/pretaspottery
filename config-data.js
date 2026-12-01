@@ -2,34 +2,34 @@ window.__CONFIG = {
   "business": {
     "name": "Pretas Pottery cerámica artesanal",
     "short_name": "Pretas Pottery",
-    "tagline": "Pretas Pottery cerámica artesanal - Mendoza",
-    "description": "Photo by Pretas Pottery cerámica artesanal on December 18, 2022.",
-    "category": "Hospedaje",
+    "tagline": "Pretas Pottery cerámica artesanal",
+    "description": "Decoraciones y regalitos hechos a mano en cerámica.",
+    "category": "Artesanía",
     "followers": 7989
   },
   "hero": {
     "video": "videos/city-video.mp4",
     "poster": "fotos/foto-01.jpg",
     "eyebrow": "Mendoza",
-    "title_line1": "Tu base en",
+    "title_line1": "Cerámica",
     "title_em": "Pretas Pottery",
     "title_line2": "",
-    "subtitle": "Cerca de todo, con toda la vibra de Mendoza."
+    "subtitle": "Decoraciones y regalitos hechos a mano."
   },
   "location": {
-    "address": "",
+    "address": "Ayacucho",
     "district": "Mendoza",
     "city": "Mendoza",
-    "province": "",
+    "province": "Mendoza",
     "country": "Argentina",
-    "map_query": "Pretas Pottery cerámica artesanal, Mendoza",
-    "map_embed": "https://maps.google.com/maps?q=Pretas+Pottery+cer%C3%A1mica+artesanal%2C+Mendoza&t=&z=15&ie=UTF8&iwloc=&output=embed",
-    "description": "Mendoza. Todo lo que querés conocer queda cerca.",
+    "map_query": "Pretas Pottery cerámica artesanal, Ayacucho, Mendoza",
+    "map_embed": "https://maps.google.com/maps?q=Pretas+Pottery+cer%C3%A1mica+artesanal%2C+Ayacucho%2C+Mendoza&t=&z=15&ie=UTF8&iwloc=&output=embed",
+    "description": "Taller de cerámica en Ayacucho, Mendoza.",
     "video": "videos/city-video.mp4"
   },
   "contact": {
-    "whatsapp": "https://wa.me/5491164106698",
-    "phone": "+5491164106698",
+    "whatsapp": "https://wa.me/5492255412437",
+    "phone": "+5492255412437",
     "email": ""
   },
   "social": {
@@ -39,131 +39,137 @@ window.__CONFIG = {
   },
   "about": {
     "eyebrow": "Nuestra historia",
-    "title": "La historia de Pretas Pottery cerámica artesanal.",
+    "title": "Pretas Pottery cerámica artesanal.",
     "paragraphs": [
-      "Pretas Pottery cerámica artesanal es un hostel familiar en Mendoza, atendido por sus dueños. Ofrecemos habitaciones privadas y compartidas, WiFi, cocina equipada, pileta y parrilla. Estamos en zona centro, cerca de todo lo que necesitás para recorrer la ciudad.",
-      "Photo by Pretas Pottery cerámica artesanal on December 18, 2022."
+      "En Pretas Pottery cerámica artesanal creamos decoraciones y regalitos únicos hechos a mano con cerámica. Cada pieza es especial, con diseños originales y acabados cuidados. Además, ofrecemos cursos y clases de cerámica para todos los niveles, donde podés aprender técnicas de modelado, torneado y decoración. Vení a conocer nuestro taller y descubrí la magia de trabajar con arcilla.",
+      "Fotografías de nuestras creaciones y taller."
     ],
     "photos": [
       {
         "src": "fotos/foto-02.jpg",
-        "alt": "Interior del hostel"
+        "alt": "Decoraciones de cerámica"
       },
       {
         "src": "fotos/foto-03.jpg",
-        "alt": "Espacios comunes"
+        "alt": "Taller de cerámica"
       }
     ]
   },
   "trust_bar": [
-    "Siempre hay alguien para ayudarte",
-    "Sin sorpresas al momento de pagar",
-    "Te contamos todo lo que necesitás saber"
+    "Piezas únicas hechas a mano",
+    "Técnicas tradicionales",
+    "Asesoramiento para tu hogar"
   ],
   "amenities": [
     {
-      "key": "bed",
-      "title": "Dormí como en casa",
-      "description": "Colchones buenos, sabanas limpias, olvidate del insomnio.",
-      "icon": "bed"
+      "key": "pieces",
+      "title": "Piezas artesanales",
+      "description": "Decoraciones y regalitos hechos a mano, únicos.",
+      "icon": "clay"
     },
     {
-      "key": "wifi",
-      "title": "WiFi sin vueltas",
-      "description": "Te conectás y funciona, así de simple.",
-      "icon": "wifi"
+      "key": "classes",
+      "title": "Clases y cursos",
+      "description": "Aprendé modelado, torno y decoración.",
+      "icon": "group"
     },
     {
-      "key": "pin",
-      "title": "Ubicación top",
-      "description": "Todo lo que querés ver queda cerca.",
-      "icon": "pin"
+      "key": "kiln",
+      "title": "Horno propio",
+      "description": "Cocción a alta temperatura para piezas duraderas.",
+      "icon": "kiln"
+    },
+    {
+      "key": "custom",
+      "title": "Diseños a medida",
+      "description": "Piezas personalizadas según tu idea.",
+      "icon": "gift"
     }
   ],
   "gallery": {
     "images": [
       {
         "src": "fotos/foto-01.jpg",
-        "alt": "Vista del alojamiento"
+        "alt": "Vista del taller de cerámica"
       },
       {
         "src": "fotos/foto-02.jpg",
-        "alt": "Interior del hostel"
+        "alt": "Decoraciones de cerámica"
       },
       {
         "src": "fotos/foto-03.jpg",
-        "alt": "Espacios comunes"
+        "alt": "Espacios de creación"
       },
       {
         "src": "fotos/foto-04.jpg",
-        "alt": "Zona de descanso"
+        "alt": "Área de secado y esmaltado"
       },
       {
         "src": "fotos/foto-05.jpg",
-        "alt": "Pileta y jardín"
+        "alt": "Jardín y obras terminadas"
       },
       {
         "src": "fotos/foto-06.jpg",
-        "alt": "Cocina del hostel"
+        "alt": "Oficina y almacenamiento"
       },
       {
         "src": "fotos/foto-07.jpg",
-        "alt": "Habitaciones"
+        "alt": "Piezas en proceso"
       },
       {
         "src": "fotos/foto-08.jpg",
-        "alt": "Terraza"
+        "alt": "Terraza de exposición"
       },
       {
         "src": "fotos/foto-09.jpg",
-        "alt": "Entrada principal"
+        "alt": "Entrada del taller"
       },
       {
         "src": "fotos/foto-10.jpg",
-        "alt": "Áreas verdes"
+        "alt": "Áreas de trabajo"
       },
       {
         "src": "fotos/foto-11.jpg",
-        "alt": "Comedor"
+        "alt": "Área de detalles"
       },
       {
         "src": "fotos/foto-12.jpg",
-        "alt": "Living común"
+        "alt": "Espacio de muestras"
       }
     ],
     "videos": []
   },
   "pricing": {
     "eyebrow": "Precios",
-    "amount": "Consultar",
-    "period": "SEGÚN TEMPORADA",
-    "title": "Escribinos y te enviamos los precios actualizados según fechas.",
-    "cta_text": "Consultar precios"
+    "amount": "Artesanal",
+    "period": "HECHO A MANO",
+    "title": "Piezas únicas y cursos de cerámica para todos los niveles.",
+    "cta_text": "Consultar por WhatsApp"
   },
   "faq": [
     {
-      "question": "¿Tienen estacionamiento?",
-      "answer": "Sí, tenemos lugar para estacionar sin cargo."
+      "question": "¿Qué técnicas de cerámica enseñan?",
+      "answer": "Trabajamos con modelado, torneado y decoración a mano. Nos adaptamos al nivel de cada estudiante."
     },
     {
-      "question": "¿Puedo pagar con tarjeta?",
-      "answer": "Consultanos, tenemos varias opciones para que te quede cómodo."
+      "question": "¿Necesito experiencia previa?",
+      "answer": "No, los cursos son para todos los niveles. Desde principiantes hasta quienes quieren perfeccionar técnicas."
     },
     {
-      "question": "¿Cuánto queda para la playa/centro?",
-      "answer": "A pocas cuadras, caminando llegás en 5 minutos."
+      "question": "¿Qué materiales están incluidos?",
+      "answer": "Arcilla, esmaltes y herramientas básicas están incluidos en el curso. Piezas adicionales tienen costo extra."
     },
     {
-      "question": "¿Se puede cancelar la reserva?",
-      "answer": "Somos flexibles, escribinos con tiempo y lo resolvemos."
+      "question": "¿Cuánto duran las clases?",
+      "answer": "Las clases tienen una duración de 2 a 3 horas, según la técnica y proyecto elegido."
     },
     {
-      "question": "¿Hay lugar para guardar equipaje?",
-      "answer": "Sí, podés dejar las valijas antes del check-in o después del check-out."
+      "question": "¿Hacen decoraciones personalizadas?",
+      "answer": "Sí, realizamos piezas únicas según tu diseño o idea. Consultanos sin compromiso."
     }
   ],
   "footer": {
-    "description": "Pretas Pottery cerámica artesanal",
+    "description": "Decoraciones y regalitos hechos a mano en cerámica.",
     "copyright": "© 2026 Pretas Pottery cerámica artesanal. Todos los derechos reservados.",
     "made_by": "Sitio hecho por Aizly"
   },
@@ -172,9 +178,9 @@ window.__CONFIG = {
       "business": {
         "name": "Pretas Pottery cerámica artesanal",
         "short_name": "Pretas Pottery",
-        "tagline": "Pretas Pottery cerámica artesanal - Accommodation",
-        "description": "Everything you need to travel easy, at Pretas Pottery cerámica artesanal.",
-        "category": "Accommodation"
+        "tagline": "Pretas Pottery cerámica artesanal",
+        "description": "Handmade ceramic decorations and souvenirs.",
+        "category": "Artesanía"
       },
       "hero": {
         "video": "videos/city-video.mp4",
@@ -183,82 +189,87 @@ window.__CONFIG = {
         "title_line1": "Discover",
         "title_em": "Pretas Pottery",
         "title_line2": "",
-        "subtitle": "A chill place to rest in Mendoza."
+        "subtitle": "Handmade ceramic decorations."
       },
       "about": {
         "eyebrow": "Who we are",
         "title": "This is Pretas Pottery cerámica artesanal.",
         "paragraphs": [
-          "At Pretas Pottery cerámica artesanal we love welcoming travelers from all over the world. We have everything you need: WiFi, pool, BBQ, kitchen and a top location in Mendoza. Drop us a message!",
-          "Photo by Pretas Pottery cerámica artesanal on December 18, 2022."
+          "At Pretas Pottery cerámica artesanal we create unique handmade ceramic decorations and souvenirs. We also offer ceramic courses for all levels, where you can learn molding, wheel-throwing, and decoration techniques. Come visit our workshop and discover the magic of working with clay!",
+          "Photos of our creations and workshop."
         ],
         "photos": [
           {
             "src": "fotos/foto-02.jpg",
-            "alt": "Interior del hostel"
+            "alt": "Ceramic decorations"
           },
           {
             "src": "fotos/foto-03.jpg",
-            "alt": "Espacios comunes"
+            "alt": "Ceramic workshop"
           }
         ]
       },
       "location": {
-        "description": "Mendoza. Walk everywhere from here."
+        "description": "Workshop in Ayacucho, Mendoza."
       },
       "pricing": {
         "eyebrow": "Prices",
-        "amount": "Ask us",
-        "period": "Varies by season",
-        "title": "Message us for updated prices based on your dates.",
-        "cta_text": "Check prices"
+        "amount": "Handmade",
+        "period": "CERAMIC ART",
+        "title": "Unique pieces and ceramic courses for all levels.",
+        "cta_text": "Inquire on WhatsApp"
       },
       "faq": [
         {
-          "question": "Is there parking?",
-          "answer": "Yes, we have free parking on the property."
+          "question": "What ceramic techniques do you teach?",
+          "answer": "We work with molding, wheel-throwing, and hand decoration. We adapt to each student's level."
         },
         {
-          "question": "How far is the beach/downtown?",
-          "answer": "Just a few blocks, about a 5-minute walk."
+          "question": "Prior experience needed?",
+          "answer": "No, courses are for all levels. From beginners to those wanting to perfect techniques."
         },
         {
-          "question": "What time can I check in and out?",
-          "answer": "We're flexible with times. Drop us a message and we'll work it out."
+          "question": "What materials are included?",
+          "answer": "Clay, basic glazes and tools are included in the course. Additional pieces have extra cost."
         },
         {
-          "question": "Can I cancel my booking?",
-          "answer": "We're flexible. Just let us know in advance and we'll sort it out."
+          "question": "How long are the classes?",
+          "answer": "Classes last 2 to 3 hours, depending on the technique and chosen project."
         },
         {
-          "question": "Are towels provided?",
-          "answer": "Message us, we usually have towels available to lend."
+          "question": "Do you do custom decorations?",
+          "answer": "Yes, we create unique pieces according to your design or idea. Contact us without commitment."
         }
       ],
       "trust_bar": [
-        "Updated availability in real time",
-        "No Booking.com commissions",
-        "We help you plan your trip"
+        "Unique handmade pieces",
+        "Traditional techniques",
+        "Home décor advisory"
       ],
       "amenities": [
         {
-          "title": "Comfortable rooms",
-          "description": "Everything you need to rest after a day of exploring.",
-          "icon": "bed"
+          "title": "Handmade pieces",
+          "description": "Unique ceramic decorations and souvenirs.",
+          "icon": "clay"
         },
         {
-          "title": "Free WiFi",
-          "description": "Internet everywhere on the property.",
-          "icon": "wifi"
+          "title": "Classes & courses",
+          "description": "Learn molding, wheel-throwing and decoration.",
+          "icon": "group"
         },
         {
-          "title": "Great location",
-          "description": "Steps away from everything you need.",
-          "icon": "pin"
+          "title": "Own kiln",
+          "description": "High-temperature firing for durable pieces.",
+          "icon": "kiln"
+        },
+        {
+          "title": "Custom designs",
+          "description": "Personalized pieces made from your idea.",
+          "icon": "gift"
         }
       ],
       "footer": {
-        "description": "Pretas Pottery cerámica artesanal",
+        "description": "Handmade ceramic decorations and souvenirs.",
         "copyright": "© 2026 Pretas Pottery cerámica artesanal. All rights reserved.",
         "made_by": "Site by Aizly"
       }
@@ -268,11 +279,11 @@ window.__CONFIG = {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "LodgingBusiness",
+        "@type": "LocalBusiness",
         "name": "Pretas Pottery cerámica artesanal",
-        "description": "Pretas Pottery cerámica artesanal: pileta, parrilla, WiFi y la mejor ubicación en Mendoza.",
+        "description": "Decoraciones y regalitos hechos a mano en cerámica. Cursos y clases de cerámica en Ayacucho, Mendoza.",
         "url": "https://www.instagram.com/pretaspottery/",
-        "telephone": "+5491164106698",
+        "telephone": "+5492255412437",
         "email": "",
         "image": "https://scontent-eze1-2.cdninstagram.com/v/t51.2885-19/476296804_1843533913156384_6882276643246126015_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GGS2YxwgawYwr4wGAL8zp6YkwoJfbkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy40NDEuQzMifQ%3D%3D&_nc_ohc=qJ6oKV9q3LEQ7kNvwEYBZ5y&_nc_oc=Adpep7JTH3jOxg28zOFiRzSnhvDVG3d8g1UP40-bHs-N4Sb1Dra8Ue_bfQif7sSdEC8b-LvgLMstyym4Xk72j4pI&_nc_zt=24&_nc_ht=scontent-eze1-2.cdninstagram.com&_nc_ss=7b7a8&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQUKXcZAnAFy3emmM8hA9Tgul4UsuGM_SQ1cNy1aqUciPQ&oe=6B13D347",
         "sameAs": [
@@ -284,42 +295,42 @@ window.__CONFIG = {
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "¿Tienen estacionamiento?",
+            "name": "¿Qué técnicas de cerámica enseñan?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sí, tenemos lugar para estacionar sin cargo."
+              "text": "Trabajamos con modelado, torneado y decoración a mano. Nos adaptamos al nivel de cada estudiante."
             }
           },
           {
             "@type": "Question",
-            "name": "¿Puedo pagar con tarjeta?",
+            "name": "¿Necesito experiencia previa?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Consultanos, tenemos varias opciones para que te quede cómodo."
+              "text": "No, los cursos son para todos los niveles. Desde principiantes hasta quienes quieren perfeccionar técnicas."
             }
           },
           {
             "@type": "Question",
-            "name": "¿Cuánto queda para la playa/centro?",
+            "name": "¿Qué materiales están incluidos?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A pocas cuadras, caminando llegás en 5 minutos."
+              "text": "Arcilla, esmaltes y herramientas básicas están incluidos en el curso. Piezas adicionales tienen costo extra."
             }
           },
           {
             "@type": "Question",
-            "name": "¿Se puede cancelar la reserva?",
+            "name": "¿Cuánto duran las clases?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Somos flexibles, escribinos con tiempo y lo resolvemos."
+              "text": "Las clases tienen una duración de 2 a 3 horas, según la técnica y proyecto elegido."
             }
           },
           {
             "@type": "Question",
-            "name": "¿Hay lugar para guardar equipaje?",
+            "name": "¿Hacen decoraciones personalizadas?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sí, podés dejar las valijas antes del check-in o después del check-out."
+              "text": "Sí, realizamos piezas únicas según tu diseño o idea. Consultanos sin compromiso."
             }
           }
         ]
