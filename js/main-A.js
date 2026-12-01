@@ -246,12 +246,12 @@ function render(c) {
         setMeta('twitter:image', 'twitter-image', fullUrl);
     }
 
-    if (c.schema_ld) {
-        el('schema-json').textContent = JSON.stringify(c.schema_ld);
-    }
+    const schemaEl = el('schema-json');
+    if (schemaEl && c.schema_ld) schemaEl.textContent = JSON.stringify(c.schema_ld);
 
     el('nav-logo').textContent = b.name || b.short_name || '';
-    el('splash-logo').textContent = b.short_name || b.name || '';
+    const splashLogo = el('splash-logo');
+    if (splashLogo) splashLogo.textContent = b.short_name || b.name || '';
     el('foot-logo').textContent = b.name || b.short_name || '';
     el('nav-cta').href = waLink;
     el('nav-cta').textContent = t('nav_cta');
