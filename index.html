@@ -776,6 +776,26 @@
       gap: 14px;
     }
 
+    .gallery-section-title {
+      font-family: 'Fraunces', serif;
+      font-size: 1.6rem;
+      font-weight: 400;
+      color: var(--cream-dark);
+      margin: 42px 0 18px;
+    }
+
+    .gallery-section-title:first-child {
+      margin-top: 0;
+    }
+
+    [data-theme="dark"] .gallery-section-title {
+      color: var(--cream-ink);
+    }
+
+    #gallery-sections .gallery-grid + .gallery-section-title {
+      margin-top: 48px;
+    }
+
     .gallery-item {
       border-radius: var(--radius);
       overflow: hidden;
@@ -1699,7 +1719,7 @@
         <span class="eyebrow" id="gallery-eyebrow">Galería</span>
         <h2 id="gallery-title">Nuestra obra</h2>
       </div>
-      <div class="gallery-grid" id="gallery-grid"></div>
+      <div id="gallery-sections"></div>
     </div>
   </section>
 

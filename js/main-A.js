@@ -321,17 +321,35 @@ function render(c) {
         `<div class="tag-card reveal">${ICONS[a.icon] ? `<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">${ICONS[a.icon].replace(/<svg[^>]*>/, '').replace('</svg>', '')}</svg>` : ''}<h3>${escapeHtml(a.title)}</h3><p>${escapeHtml(a.description)}</p></div>`
     ).join('');
 
-    el('gallery-title').textContent = `${t('gallery_title_prefix')}.`;
+    el('gallery-title').textContent = g.title || `${t('gallery_title_prefix')}.`;
     const galleryEyebrow = el('gallery-eyebrow');
-    if (galleryEyebrow) galleryEyebrow.style.display = 'none';
-    let galleryHtml = '';
+    if (galleryEyebrow) {
+        galleryEyebrow.textContent = g.eyebrow || t('gallery_eyebrow');
+        galleryEyebrow.style.display = '';
+    }
+
     lbItems = [];
-    (g.images || []).forEach(img => {
-        galleryHtml += `<div class="gallery-item reveal"><img src="${escapeHtml(img.src)}" alt="${escapeHtml(img.alt || '')}" loading="lazy"><div class="gallery-overlay"><span>${escapeHtml(img.alt || '')}</span></div></div>`;
-        lbItems.push({ type: 'image', src: img.src, alt: img.alt || '' });
+    const sections = (g.sections && g.sections.length)
+        ? g.sections
+        : [{ title: '', images: g.images || [] }];
+
+    let galleryHtml = '';
+    sections.forEach(section => {
+        const imgs = section.images || [];
+        if (!imgs.length) return;
+        if (section.title) {
+            galleryHtml += `<h3 class="gallery-section-title reveal">${escapeHtml(section.title)}</h3>`;
+        }
+        galleryHtml += '<div class="gallery-grid">';
+        imgs.forEach(img => {
+            galleryHtml += `<div class="gallery-item reveal"><img src="${escapeHtml(img.src)}" alt="${escapeHtml(img.alt || '')}" loading="lazy"><div class="gallery-overlay"><span>${escapeHtml(img.alt || '')}</span></div></div>`;
+            lbItems.push({ type: 'image', src: img.src, alt: img.alt || '' });
+        });
+        galleryHtml += '</div>';
     });
-    // Videos removed from gallery - hero section uses the video background
-    el('gallery-grid').innerHTML = galleryHtml;
+
+    const galleryContainer = el('gallery-sections') || el('gallery-grid');
+    if (galleryContainer) galleryContainer.innerHTML = galleryHtml;
 
     setTimeout(() => {
         document.querySelectorAll('.gallery-item').forEach((item, i) => {

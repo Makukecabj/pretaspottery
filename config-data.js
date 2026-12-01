@@ -1,20 +1,20 @@
 window.__CONFIG = {
   "business": {
-    "name": "Pretas Pottery cerÃ¡mica artesanal",
+    "name": "Pretas Pottery cerámica artesanal",
     "short_name": "Pretas Pottery",
-    "tagline": "Pretas Pottery cerÃ¡mica artesanal",
-    "description": "Decoraciones y regalitos hechos a mano en cerÃ¡mica en Ayacucho, Buenos Aires.",
-    "category": "ArtesanÃ­a",
+    "tagline": "Pretas Pottery cerámica artesanal",
+    "description": "Decoraciones y regalitos hechos a mano en cerámica en Ayacucho, Buenos Aires.",
+    "category": "Artesanía",
     "followers": 7989
   },
   "hero": {
     "video": "videos/video-saumerios.mp4",
     "poster": "fotos/hornitos/saumerio-velas.jpeg",
     "eyebrow": "Ayacucho, Buenos Aires",
-    "title_line1": "CerÃ¡mica artesanal",
+    "title_line1": "Cerámica artesanal",
     "title_em": "hecha a mano",
     "title_line2": "",
-    "subtitle": "Piezas Ãºnicas en cerÃ¡mica: platos, juegos de tÃ©, hornitos y saumerios."
+    "subtitle": "Piezas únicas en cerámica: platos, juegos de té, hornitos y saumerios."
   },
   "location": {
     "address": "Ayacucho",
@@ -22,9 +22,9 @@ window.__CONFIG = {
     "city": "Ayacucho",
     "province": "Buenos Aires",
     "country": "Argentina",
-    "map_query": "Pretas Pottery cerÃ¡mica artesanal, Ayacucho, Buenos Aires",
+    "map_query": "Pretas Pottery cerámica artesanal, Ayacucho, Buenos Aires",
     "map_embed": "https://maps.google.com/maps?q=Pretas+Pottery+cer%C3%A1mica+artesanal%2C+Ayacucho%2C+Buenos+Aires&t=&z=15&ie=UTF8&iwloc=&output=embed",
-    "description": "Taller de cerÃ¡mica en Ayacucho, Buenos Aires."
+    "description": "Taller de cerámica en Ayacucho, Buenos Aires."
   },
   "contact": {
     "whatsapp": "https://wa.me/5492255412437",
@@ -38,15 +38,15 @@ window.__CONFIG = {
   },
   "about": {
     "eyebrow": "Nuestra historia",
-    "title": "Piezas Ãºnicas, hechas con amor.",
+    "title": "Piezas únicas, hechas con amor.",
     "paragraphs": [
-      "En Pretas Pottery creamos cerÃ¡mica artesanal en Ayacucho, Buenos Aires. Cada pieza es hecha a mano, con diseÃ±os originales y acabados cuidados que buscan acompaÃ±ar tus momentos cotidianos.",
-      "EncontrÃ¡ platos, juegos de tÃ©, hornitos, saumerios y piezas decorativas. TambiÃ©n realizamos piezas personalizadas y cursos para quienes quieran descubrir la magia de la arcilla."
+      "En Pretas Pottery creamos cerámica artesanal en Ayacucho, Buenos Aires. Cada pieza es hecha a mano, con diseños originales y acabados cuidados que buscan acompañar tus momentos cotidianos.",
+      "Encontrá platos, juegos de té, hornitos, saumerios y piezas decorativas. También realizamos piezas personalizadas y cursos para quienes quieran descubrir la magia de la arcilla."
     ],
     "photos": [
       {
         "src": "fotos/platos/plato-hondo.jpeg",
-        "alt": "Plato de cerÃ¡mica artesanal"
+        "alt": "Plato de cerámica artesanal"
       },
       {
         "src": "fotos/hornitos/Taller.jpeg",
@@ -55,27 +55,27 @@ window.__CONFIG = {
     ]
   },
   "trust_bar": [
-    "Piezas Ãºnicas hechas a mano",
-    "CerÃ¡mica artesanal en Ayacucho",
-    "DiseÃ±os personalizados"
+    "Piezas únicas hechas a mano",
+    "Cerámica artesanal en Ayacucho",
+    "Diseños personalizados"
   ],
   "amenities": [
     {
       "key": "pieces",
       "title": "Piezas artesanales",
-      "description": "Platos, tazas, jarras y objetos Ãºnicos hechos a mano.",
+      "description": "Platos, tazas, jarras y objetos únicos hechos a mano.",
       "icon": "clay"
     },
     {
       "key": "custom",
-      "title": "DiseÃ±os a medida",
-      "description": "Piezas personalizadas segÃºn tu idea o necesidad.",
+      "title": "Diseños a medida",
+      "description": "Piezas personalizadas según tu idea o necesidad.",
       "icon": "gift"
     },
     {
       "key": "classes",
       "title": "Clases y cursos",
-      "description": "AprendÃ© modelado, torno y decoraciÃ³n en cerÃ¡mica.",
+      "description": "Aprendé modelado, torno y decoración en cerámica.",
       "icon": "group"
     },
     {
@@ -86,31 +86,48 @@ window.__CONFIG = {
     }
   ],
   "gallery": {
-    "images": [
-      { "src": "fotos/platos/plato-hondo.jpeg", "alt": "Plato hondo artesanal" },
-      { "src": "fotos/platos/platos-arg.jpeg", "alt": "Platos Argentina" },
-      { "src": "fotos/platos/platos-arg2.jpeg", "alt": "Platos artesanales" },
-      { "src": "fotos/platos/platos-argentina.jpeg", "alt": "Platos con diseÃ±o argentino" },
-      { "src": "fotos/platos/platos-cereales.jpeg", "alt": "Platos para cereales" },
-      { "src": "fotos/platos/platos-hondos2.jpeg", "alt": "Platos hondos" },
-      { "src": "fotos/platos/platos-hondos3.jpeg", "alt": "Platos hondos artesanales" },
-      { "src": "fotos/platos/fuente-tortas.jpeg", "alt": "Fuente para tortas" },
-      { "src": "fotos/te/kit-te.jpeg", "alt": "Kit de tÃ© en cerÃ¡mica" },
-      { "src": "fotos/te/jarra-arg.jpeg", "alt": "Jarra artesanal" },
-      { "src": "fotos/te/jarra2.jpeg", "alt": "Jarra de cerÃ¡mica" },
-      { "src": "fotos/te/kit-jarra-vajilla.jpeg", "alt": "Kit jarra y vajilla" },
-      { "src": "fotos/te/mantequera.jpeg", "alt": "Mantequera artesanal" },
-      { "src": "fotos/te/mantequera2.jpeg", "alt": "Mantequera de cerÃ¡mica" },
-      { "src": "fotos/te/cafetera.jpeg", "alt": "Cafetera de cerÃ¡mica" },
-      { "src": "fotos/te/cafetera2.jpeg", "alt": "Cafetera artesanal" },
-      { "src": "fotos/hornitos/saumerio-velas.jpeg", "alt": "Saumerio y velas" },
-      { "src": "fotos/hornitos/Lulu.jpeg", "alt": "Hornito Lulu" },
-      { "src": "fotos/hornitos/lulu2.jpeg", "alt": "Hornito artesanal" },
-      { "src": "fotos/hornitos/vaso-fernet.jpeg", "alt": "Vaso de fernet artesanal" },
-      { "src": "fotos/hornitos/vaso-fernet2.jpeg", "alt": "Vaso de fernet" },
-      { "src": "fotos/hornitos/colores-taller.jpeg", "alt": "Colores en el taller" },
-      { "src": "fotos/hornitos/Taller.jpeg", "alt": "Taller de cerÃ¡mica" },
-      { "src": "fotos/hornitos/pigmentos.jpeg", "alt": "Pigmentos y esmaltes" }
+    "eyebrow": "Galería",
+    "title": "Nuestras creaciones",
+    "sections": [
+      {
+        "title": "Platos",
+        "images": [
+          { "src": "fotos/platos/plato-hondo.jpeg", "alt": "Plato hondo artesanal" },
+          { "src": "fotos/platos/platos-arg.jpeg", "alt": "Platos Argentina" },
+          { "src": "fotos/platos/platos-arg2.jpeg", "alt": "Platos artesanales" },
+          { "src": "fotos/platos/platos-argentina.jpeg", "alt": "Platos con diseño argentino" },
+          { "src": "fotos/platos/platos-cereales.jpeg", "alt": "Platos para cereales" },
+          { "src": "fotos/platos/platos-hondos2.jpeg", "alt": "Platos hondos" },
+          { "src": "fotos/platos/platos-hondos3.jpeg", "alt": "Platos hondos artesanales" },
+          { "src": "fotos/platos/fuente-tortas.jpeg", "alt": "Fuente para tortas" }
+        ]
+      },
+      {
+        "title": "Juegos de té",
+        "images": [
+          { "src": "fotos/te/kit-te.jpeg", "alt": "Kit de té en cerámica" },
+          { "src": "fotos/te/jarra-arg.jpeg", "alt": "Jarra artesanal" },
+          { "src": "fotos/te/jarra2.jpeg", "alt": "Jarra de cerámica" },
+          { "src": "fotos/te/kit-jarra-vajilla.jpeg", "alt": "Kit jarra y vajilla" },
+          { "src": "fotos/te/mantequera.jpeg", "alt": "Mantequera artesanal" },
+          { "src": "fotos/te/mantequera2.jpeg", "alt": "Mantequera de cerámica" },
+          { "src": "fotos/te/cafetera.jpeg", "alt": "Cafetera de cerámica" },
+          { "src": "fotos/te/cafetera2.jpeg", "alt": "Cafetera artesanal" }
+        ]
+      },
+      {
+        "title": "Hornitos y saumerios",
+        "images": [
+          { "src": "fotos/hornitos/saumerio-velas.jpeg", "alt": "Saumerio y velas" },
+          { "src": "fotos/hornitos/Lulu.jpeg", "alt": "Hornito Lulu" },
+          { "src": "fotos/hornitos/lulu2.jpeg", "alt": "Hornito artesanal" },
+          { "src": "fotos/hornitos/vaso-fernet.jpeg", "alt": "Vaso de fernet artesanal" },
+          { "src": "fotos/hornitos/vaso-fernet2.jpeg", "alt": "Vaso de fernet" },
+          { "src": "fotos/hornitos/colores-taller.jpeg", "alt": "Colores en el taller" },
+          { "src": "fotos/hornitos/Taller.jpeg", "alt": "Taller de cerámica" },
+          { "src": "fotos/hornitos/pigmentos.jpeg", "alt": "Pigmentos y esmaltes" }
+        ]
+      }
     ],
     "videos": []
   },
@@ -118,34 +135,34 @@ window.__CONFIG = {
     "eyebrow": "Precios",
     "amount": "Consultar",
     "period": "HECHO A MANO",
-    "title": "Piezas Ãºnicas y cursos de cerÃ¡mica para todos los niveles.",
+    "title": "Piezas únicas y cursos de cerámica para todos los niveles.",
     "cta_text": "Consultar por WhatsApp"
   },
   "faq": [
     {
-      "question": "Â¿QuÃ© tÃ©cnicas de cerÃ¡mica enseÃ±an?",
-      "answer": "Trabajamos con modelado, torneado y decoraciÃ³n a mano. Nos adaptamos al nivel de cada estudiante."
+      "question": "¿Qué técnicas de cerámica enseñan?",
+      "answer": "Trabajamos con modelado, torneado y decoración a mano. Nos adaptamos al nivel de cada estudiante."
     },
     {
-      "question": "Â¿Necesito experiencia previa?",
-      "answer": "No, los cursos son para todos los niveles. Desde principiantes hasta quienes quieren perfeccionar tÃ©cnicas."
+      "question": "¿Necesito experiencia previa?",
+      "answer": "No, los cursos son para todos los niveles. Desde principiantes hasta quienes quieren perfeccionar técnicas."
     },
     {
-      "question": "Â¿QuÃ© materiales estÃ¡n incluidos?",
-      "answer": "Arcilla, esmaltes y herramientas bÃ¡sicas estÃ¡n incluidos en el curso. Piezas adicionales tienen costo extra."
+      "question": "¿Qué materiales están incluidos?",
+      "answer": "Arcilla, esmaltes y herramientas básicas están incluidos en el curso. Piezas adicionales tienen costo extra."
     },
     {
-      "question": "Â¿Hacen piezas personalizadas?",
-      "answer": "SÃ­, realizamos piezas Ãºnicas segÃºn tu diseÃ±o o idea. Consultanos por WhatsApp sin compromiso."
+      "question": "¿Hacen piezas personalizadas?",
+      "answer": "Sí, realizamos piezas únicas según tu diseño o idea. Consultanos por WhatsApp sin compromiso."
     },
     {
-      "question": "Â¿CÃ³mo puedo comprar una pieza?",
-      "answer": "PodÃ©s ver nuestras creaciones en la galerÃ­a y escribirnos por WhatsApp para consultar disponibilidad y coordinar la entrega."
+      "question": "¿Cómo puedo comprar una pieza?",
+      "answer": "Podés ver nuestras creaciones en la galería y escribirnos por WhatsApp para consultar disponibilidad y coordinar la entrega."
     }
   ],
   "footer": {
-    "description": "CerÃ¡mica artesanal hecha a mano en Ayacucho, Buenos Aires.",
-    "copyright": "Â© 2026 Pretas Pottery cerÃ¡mica artesanal. Todos los derechos reservados.",
+    "description": "Cerámica artesanal hecha a mano en Ayacucho, Buenos Aires.",
+    "copyright": "© 2026 Pretas Pottery cerámica artesanal. Todos los derechos reservados.",
     "made_by": "Sitio hecho por Aizly"
   },
   "i18n": {
@@ -178,6 +195,52 @@ window.__CONFIG = {
           { "src": "fotos/hornitos/Taller.jpeg", "alt": "Pretas Pottery workshop" }
         ]
       },
+      "gallery": {
+        "eyebrow": "Gallery",
+        "title": "Our creations",
+        "sections": [
+          {
+            "title": "Plates",
+            "images": [
+              { "src": "fotos/platos/plato-hondo.jpeg", "alt": "Handmade deep plate" },
+              { "src": "fotos/platos/platos-arg.jpeg", "alt": "Argentina plates" },
+              { "src": "fotos/platos/platos-arg2.jpeg", "alt": "Handmade plates" },
+              { "src": "fotos/platos/platos-argentina.jpeg", "alt": "Plates with Argentine design" },
+              { "src": "fotos/platos/platos-cereales.jpeg", "alt": "Cereal bowls" },
+              { "src": "fotos/platos/platos-hondos2.jpeg", "alt": "Deep plates" },
+              { "src": "fotos/platos/platos-hondos3.jpeg", "alt": "Handmade deep plates" },
+              { "src": "fotos/platos/fuente-tortas.jpeg", "alt": "Cake stand" }
+            ]
+          },
+          {
+            "title": "Tea sets",
+            "images": [
+              { "src": "fotos/te/kit-te.jpeg", "alt": "Ceramic tea set" },
+              { "src": "fotos/te/jarra-arg.jpeg", "alt": "Handmade pitcher" },
+              { "src": "fotos/te/jarra2.jpeg", "alt": "Ceramic pitcher" },
+              { "src": "fotos/te/kit-jarra-vajilla.jpeg", "alt": "Pitcher and tableware set" },
+              { "src": "fotos/te/mantequera.jpeg", "alt": "Handmade butter dish" },
+              { "src": "fotos/te/mantequera2.jpeg", "alt": "Ceramic butter dish" },
+              { "src": "fotos/te/cafetera.jpeg", "alt": "Ceramic coffee pot" },
+              { "src": "fotos/te/cafetera2.jpeg", "alt": "Handmade coffee pot" }
+            ]
+          },
+          {
+            "title": "Incense burners & warmers",
+            "images": [
+              { "src": "fotos/hornitos/saumerio-velas.jpeg", "alt": "Incense burner and candles" },
+              { "src": "fotos/hornitos/Lulu.jpeg", "alt": "Lulu warmer" },
+              { "src": "fotos/hornitos/lulu2.jpeg", "alt": "Handmade warmer" },
+              { "src": "fotos/hornitos/vaso-fernet.jpeg", "alt": "Handmade fernet cup" },
+              { "src": "fotos/hornitos/vaso-fernet2.jpeg", "alt": "Fernet cup" },
+              { "src": "fotos/hornitos/colores-taller.jpeg", "alt": "Workshop colors" },
+              { "src": "fotos/hornitos/Taller.jpeg", "alt": "Ceramic workshop" },
+              { "src": "fotos/hornitos/pigmentos.jpeg", "alt": "Pigments and glazes" }
+            ]
+          }
+        ],
+        "videos": []
+      },
       "location": {
         "description": "Ceramic workshop in Ayacucho, Buenos Aires."
       },
@@ -208,7 +271,7 @@ window.__CONFIG = {
       ],
       "footer": {
         "description": "Handmade ceramics crafted in Ayacucho, Buenos Aires.",
-        "copyright": "Â© 2026 Pretas Pottery Handmade Ceramics. All rights reserved.",
+        "copyright": "© 2026 Pretas Pottery Handmade Ceramics. All rights reserved.",
         "made_by": "Site by Aizly"
       }
     }
@@ -218,8 +281,8 @@ window.__CONFIG = {
     "@graph": [
       {
         "@type": "LocalBusiness",
-        "name": "Pretas Pottery cerÃ¡mica artesanal",
-        "description": "Decoraciones y regalitos hechos a mano en cerÃ¡mica en Ayacucho, Buenos Aires.",
+        "name": "Pretas Pottery cerámica artesanal",
+        "description": "Decoraciones y regalitos hechos a mano en cerámica en Ayacucho, Buenos Aires.",
         "url": "https://pretaspottery.vercel.app/",
         "telephone": "+5492255412437",
         "image": "https://pretaspottery.vercel.app/fotos/platos/plato-hondo.jpeg",
