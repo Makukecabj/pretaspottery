@@ -360,7 +360,7 @@ function render(c) {
         { question: currentLang === 'en' ? 'Do you teach courses?' : '¿Dan cursos?', answer: currentLang === 'en' ? 'Yes, for all levels: molding, wheel-throwing and decoration.' : 'Sí, para todos los niveles: modelado, torneado y decoración.' },
         { question: currentLang === 'en' ? 'Do you make custom pieces?' : '¿Hacen piezas personalizadas?', answer: currentLang === 'en' ? 'Yes, tell us your idea and we will make it.' : 'Sí, contanos tu idea y la hacemos.' },
         { question: currentLang === 'en' ? 'How do I inquire?' : '¿Cómo consulto?', answer: currentLang === 'en' ? 'Message us on WhatsApp and we will reply right away.' : 'Escribinos por WhatsApp y te respondemos al toque.' },
-        { question: currentLang === 'en' ? 'Where are you located?' : '¿Dónde están?', answer: currentLang === 'en' ? 'In Ayacucho, Mendoza.' : 'En Ayacucho, Mendoza.' }
+        { question: currentLang === 'en' ? 'Where are you located?' : '¿Dónde están?', answer: currentLang === 'en' ? 'In Ayacucho, Buenos Aires.' : 'En Ayacucho, Buenos Aires.' }
     ];
     el('faq-list').innerHTML = faqItems.map(f =>
         `<div class="faq-item"><button class="faq-q"><span>${escapeHtml(f.question)}</span><span class="plus">+</span></button><div class="faq-a"><p>${escapeHtml(f.answer)}</p></div></div>`

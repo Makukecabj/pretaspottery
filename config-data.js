@@ -8,9 +8,9 @@ window.__CONFIG = {
     "followers": 7989
   },
   "hero": {
-    "video": "videos/city-video.mp4",
+    "video": "videos/mary.mp4",
     "poster": "fotos/foto-01.jpg",
-    "eyebrow": "Mendoza",
+    "eyebrow": "Ayacucho, Buenos Aires",
     "title_line1": "Cerámica",
     "title_em": "Pretas Pottery",
     "title_line2": "",
@@ -18,14 +18,14 @@ window.__CONFIG = {
   },
   "location": {
     "address": "Ayacucho",
-    "district": "Mendoza",
-    "city": "Mendoza",
-    "province": "Mendoza",
+    "district": "Ayacucho",
+    "city": "Ayacucho",
+    "province": "Buenos Aires",
     "country": "Argentina",
-    "map_query": "Pretas Pottery cerámica artesanal, Ayacucho, Mendoza",
-    "map_embed": "https://maps.google.com/maps?q=Pretas+Pottery+cer%C3%A1mica+artesanal%2C+Ayacucho%2C+Mendoza&t=&z=15&ie=UTF8&iwloc=&output=embed",
-    "description": "Taller de cerámica en Ayacucho, Mendoza.",
-    "video": "videos/city-video.mp4"
+    "map_query": "Pretas Pottery cerámica artesanal, Ayacucho, Buenos Aires",
+    "map_embed": "https://maps.google.com/maps?q=Pretas+Pottery+cer%C3%A1mica+artesanal%2C+Ayacucho%2C+Buenos+Aires&t=&z=15&ie=UTF8&iwloc=&output=embed",
+    "description": "Taller de cerámica en Ayacucho, Buenos Aires.",
+    "video": "videos/mary.mp4"
   },
   "contact": {
     "whatsapp": "https://wa.me/5492255412437",
@@ -183,7 +183,7 @@ window.__CONFIG = {
         "category": "Artesanía"
       },
       "hero": {
-        "video": "videos/city-video.mp4",
+        "video": "videos/mary.mp4",
         "poster": "fotos/foto-01.jpg",
         "eyebrow": "",
         "title_line1": "Discover",
@@ -210,7 +210,7 @@ window.__CONFIG = {
         ]
       },
       "location": {
-        "description": "Workshop in Ayacucho, Mendoza."
+        "description": "Workshop in Ayacucho, Buenos Aires."
       },
       "pricing": {
         "eyebrow": "Prices",
@@ -281,7 +281,7 @@ window.__CONFIG = {
       {
         "@type": "LocalBusiness",
         "name": "Pretas Pottery cerámica artesanal",
-        "description": "Decoraciones y regalitos hechos a mano en cerámica. Cursos y clases de cerámica en Ayacucho, Mendoza.",
+        "description": "Decoraciones y regalitos hechos a mano en cerámica. Cursos y clases de cerámica en Ayacucho, Buenos Aires.",
         "url": "https://www.instagram.com/pretaspottery/",
         "telephone": "+5492255412437",
         "email": "",
