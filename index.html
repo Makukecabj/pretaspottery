@@ -52,15 +52,32 @@
     [data-theme="dark"] {
       --cream-dark: #5D4037;
       --cream: #3E2723;
-      --cream-warm: #5D4037;
-      --cream-soft: #795548;
-      --cream-ink: #E8E8E0;
-      --cream-line: rgba(92, 70, 52, 0.2);
+      --cream-warm: #4A332D;
+      --cream-soft: #DDD0C0;
+      --cream-ink: #F5EFE6;
+      --cream-line: rgba(245, 239, 230, 0.14);
       --shadow: 0 20px 50px -20px rgba(0, 0, 0, 0.5);
       --card-bg: #3E2723;
-      --section-alt-bg: #5D4037;
+      --section-alt-bg: #4A332D;
       --header-scrolled-bg: rgba(62, 39, 35, 0.92);
       --header-scrolled-shadow: 0 8px 24px -12px rgba(0, 0, 0, 0.3);
+    }
+
+    [data-theme="dark"] .eyebrow,
+    [data-theme="dark"] .tag-card .icon,
+    [data-theme="dark"] .gallery-section-title,
+    [data-theme="dark"] .gallery-back,
+    [data-theme="dark"] .contact-email-btn {
+      color: var(--cream-ink);
+    }
+
+    [data-theme="dark"] .gallery-back {
+      border-color: rgba(245,239,230,0.2);
+    }
+
+    [data-theme="dark"] .gallery-back:hover {
+      background: rgba(245,239,230,0.08);
+      border-color: rgba(245,239,230,0.35);
     }
 
     * {
