@@ -54,7 +54,7 @@ const I18N = {
         contact_whatsapp_desc: "Respondemos en el día. Contanos qué pieza te interesa o qué querés encargar.",
         contact_whatsapp_btn: "Escribir por WhatsApp",
         contact_email_title: "Escribinos un email",
-        contact_email_desc: "Para pedidos personalizados, cursos o consultas generales.",
+        contact_email_desc: "Para pedidos personalizados o consultas generales.",
         foot_nav: "Navegación",
         mobile_bar: "Consultar por WhatsApp",
         lang_btn: "EN",
@@ -85,7 +85,7 @@ const I18N = {
         contact_whatsapp_desc: "We reply the same day. Tell us which piece you're interested in or what you'd like to order.",
         contact_whatsapp_btn: "Write on WhatsApp",
         contact_email_title: "Send us an email",
-        contact_email_desc: "For custom orders, courses, or general inquiries.",
+        contact_email_desc: "For custom orders or general inquiries.",
         foot_nav: "Navigation",
         mobile_bar: "Message on WhatsApp",
         lang_btn: "ES",
@@ -152,6 +152,8 @@ function applyTheme(theme) {
         sun.style.display = theme === 'dark' ? 'none' : 'block';
         moon.style.display = theme === 'dark' ? 'block' : 'none';
     }
+    const themeColor = document.querySelector('meta[name="theme-color"]');
+    if (themeColor) themeColor.setAttribute('content', theme === 'dark' ? '#3E2723' : '#F5E9DC');
 }
 
 function applyLang(lang) {
@@ -307,7 +309,7 @@ function render(c) {
     el('about-eyebrow').textContent = ab.eyebrow || t('about_eyebrow');
     el('about-title').textContent = ab.title || '';
     // About paragraphs: se traducen completos desde el config (getLocalizedConfig mergea)
-    el('about-paragraphs').innerHTML = (ab.paragraphs || []).map(p => `<p style="color:var(--ink-soft);font-size:1.02rem;max-width:480px;margin-bottom:14px;">${safeHtml(p)}</p>`).join('');
+    el('about-paragraphs').innerHTML = (ab.paragraphs || []).map(p => `<p style="color:var(--text-secondary);font-size:1.02rem;max-width:480px;margin-bottom:14px;">${safeHtml(p)}</p>`).join('');
     const photos = ab.photos || [];
     el('about-photos').innerHTML = photos.map((p, i) =>
         `<img src="${escapeHtml(p.src)}" alt="${escapeHtml(p.alt || '')}" class="about-photo ${i === 0 ? 'p1' : 'p2'}">`
@@ -403,8 +405,9 @@ function render(c) {
     el('pricing-cta').textContent = pr.cta_text || t('nav_cta');
     const pricingSection = document.getElementById('precios');
     if (pricingSection) {
-        const hasPrice = pr.amount && pr.amount !== 'Consultar' && pr.amount !== 'Ask us';
-        pricingSection.style.display = hasPrice ? '' : 'none';
+        // Se muestra también cuando el precio es "Consultar": la sección tiene
+        // contenido propio y el menú enlaza a ella.
+        pricingSection.style.display = pr.amount ? '' : 'none';
     }
 
     const faqItems = (lc.faq && lc.faq.length) ? lc.faq : [
@@ -438,7 +441,8 @@ function render(c) {
     const locTitleSuffix = isCoast ? (currentLang === 'en' ? ', steps from the beach' : ', a metros de las playas') : (currentLang === 'en' ? ', close to everything' : ', cerca de todo');
     el('loc-eyebrow').textContent = t('loc_eyebrow');
     el('loc-title').textContent = `${loc.district || loc.city || ''}${locTitleSuffix}`.trim();
-    el('loc-address').textContent = `${loc.address || ''}, ${loc.city || ''}`;
+    const addressParts = [loc.address || loc.city, loc.province, loc.country].filter(Boolean);
+    el('loc-address').textContent = addressParts.join(', ');
     el('loc-description').textContent = loc.description || '';
     const highlights = loc.highlights || [];
     const highlightsEl = el('loc-highlights');

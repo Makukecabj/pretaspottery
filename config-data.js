@@ -41,7 +41,7 @@ window.__CONFIG = {
     "title": "Piezas únicas, hechas con amor.",
     "paragraphs": [
       "En Pretas Pottery creamos cerámica artesanal en Ayacucho, Buenos Aires. Cada pieza es hecha a mano, con diseños originales y acabados cuidados que buscan acompañar tus momentos cotidianos.",
-      "Encontrá platos, juegos de té, hornitos, saumerios y piezas decorativas. También realizamos piezas personalizadas y cursos para quienes quieran descubrir la magia de la arcilla."
+      "Encontrá platos, juegos de té, hornitos, saumerios y piezas decorativas. También realizamos piezas personalizadas según tu idea o diseño."
     ],
     "photos": [
       {
@@ -71,12 +71,6 @@ window.__CONFIG = {
       "title": "Diseños a medida",
       "description": "Piezas personalizadas según tu idea o necesidad.",
       "icon": "gift"
-    },
-    {
-      "key": "classes",
-      "title": "Clases y cursos",
-      "description": "Aprendé modelado, torno y decoración en cerámica.",
-      "icon": "group"
     },
     {
       "key": "kiln",
@@ -224,22 +218,10 @@ window.__CONFIG = {
     "eyebrow": "Precios",
     "amount": "Consultar",
     "period": "HECHO A MANO",
-    "title": "Piezas únicas y cursos de cerámica para todos los niveles.",
+    "title": "Piezas únicas de cerámica hechas a mano.",
     "cta_text": "Consultar por WhatsApp"
   },
   "faq": [
-    {
-      "question": "¿Qué técnicas de cerámica enseñan?",
-      "answer": "Trabajamos con modelado, torneado y decoración a mano. Nos adaptamos al nivel de cada estudiante."
-    },
-    {
-      "question": "¿Necesito experiencia previa?",
-      "answer": "No, los cursos son para todos los niveles. Desde principiantes hasta quienes quieren perfeccionar técnicas."
-    },
-    {
-      "question": "¿Qué materiales están incluidos?",
-      "answer": "Arcilla, esmaltes y herramientas básicas están incluidos en el curso. Piezas adicionales tienen costo extra."
-    },
     {
       "question": "¿Hacen piezas personalizadas?",
       "answer": "Sí, realizamos piezas únicas según tu diseño o idea. Consultanos por WhatsApp sin compromiso."
@@ -277,7 +259,7 @@ window.__CONFIG = {
         "title": "Unique pieces, made with love.",
         "paragraphs": [
           "At Pretas Pottery we create handmade ceramics in Ayacucho, Buenos Aires. Each piece is crafted by hand, with original designs and careful finishes meant to accompany your everyday moments.",
-          "Find plates, tea sets, incense burners, and decorative pieces. We also make custom pieces and offer courses for those who want to discover the magic of clay."
+          "Find plates, tea sets, incense burners, and decorative pieces. We also make custom pieces based on your idea or design."
         ],
         "photos": [
           {
@@ -432,22 +414,10 @@ window.__CONFIG = {
         "eyebrow": "Pricing",
         "amount": "Inquire",
         "period": "HANDMADE",
-        "title": "Unique pieces and ceramic courses for all levels.",
+        "title": "Unique handmade ceramic pieces.",
         "cta_text": "Inquire on WhatsApp"
       },
       "faq": [
-        {
-          "question": "What ceramic techniques do you teach?",
-          "answer": "We work with hand modeling, wheel throwing, and decoration. We adapt to each student's level."
-        },
-        {
-          "question": "Do I need prior experience?",
-          "answer": "No, courses are for all levels, from beginners to those looking to refine their techniques."
-        },
-        {
-          "question": "What materials are included?",
-          "answer": "Clay, glazes, and basic tools are included. Additional pieces have an extra cost."
-        },
         {
           "question": "Do you make custom pieces?",
           "answer": "Yes, we create unique pieces based on your idea or design. Contact us on WhatsApp with no commitment."
@@ -472,11 +442,6 @@ window.__CONFIG = {
           "title": "Custom designs",
           "description": "Personalized pieces made from your idea.",
           "icon": "gift"
-        },
-        {
-          "title": "Classes & courses",
-          "description": "Learn modeling, wheel throwing, and ceramic decoration.",
-          "icon": "group"
         },
         {
           "title": "Made in workshop",

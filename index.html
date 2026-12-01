@@ -40,6 +40,11 @@
       --cream-warm: #E8DED0;
       --cream-soft: #F0E6D2;
       --cream-ink: #4D3722;
+      --text-secondary: #6B5848;
+      --eyebrow-ink: #7A4E24;
+      --gold-soft: #F5E3BE;
+      --gold-ink: #8A5B12;
+      --on-gold: #3E2723;
       --cream-line: rgba(139, 90, 43, 0.15);
       --radius: 18px;
       --shadow: 0 20px 50px -20px rgba(139, 90, 43, 0.3);
@@ -55,6 +60,8 @@
       --cream-warm: #4A332D;
       --cream-soft: #DDD0C0;
       --cream-ink: #F5EFE6;
+      --text-secondary: #D8C9B8;
+      --gold-ink: #D4A853;
       --cream-line: rgba(245, 239, 230, 0.14);
       --shadow: 0 20px 50px -20px rgba(0, 0, 0, 0.5);
       --card-bg: #3E2723;
@@ -69,6 +76,12 @@
     [data-theme="dark"] .gallery-back,
     [data-theme="dark"] .contact-email-btn {
       color: var(--cream-ink);
+    }
+
+    /* El eyebrow sobre fondos oscuros (hero y ubicación) debe ser siempre claro */
+    .hero-content .eyebrow,
+    .loc-info .eyebrow {
+      color: var(--cream-soft);
     }
 
     [data-theme="dark"] .gallery-back {
@@ -138,7 +151,7 @@
       text-transform: uppercase;
       letter-spacing: 0.18em;
       font-size: 0.72rem;
-      color: var(--cream-dark);
+      color: var(--eyebrow-ink);
       font-weight: 500;
     }
 
@@ -191,7 +204,7 @@
       color: var(--cream-soft);
       font-size: 0.88rem;
       font-weight: 600;
-      opacity: 0.88;
+      opacity: 1;
     }
 
     .trust-item .trust-icon {
@@ -203,7 +216,7 @@
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
-      color: var(--cream-ink);
+      color: var(--cream-soft);
     }
 
     .trust-item .trust-icon svg {
@@ -229,7 +242,7 @@
       justify-content: center;
       gap: 10px;
       background: #D4A853;
-      color: var(--cream-dark);
+      color: var(--on-gold);
       padding: 12px;
       border-radius: 999px;
       font-weight: 700;
@@ -383,6 +396,13 @@
       background: var(--cream-ink);
     }
 
+    /* El CTA del menú conserva el texto oscuro sobre el fondo dorado */
+    .nav-links a.btn-gold,
+    header.scrolled .nav-links a.btn-gold,
+    [data-theme="dark"] header.scrolled .nav-links a.btn-gold {
+      color: var(--on-gold);
+    }
+
     .btn {
       display: inline-flex;
       align-items: center;
@@ -396,7 +416,7 @@
 
     .btn-gold {
       background: #D4A853;
-      color: var(--cream-dark);
+      color: var(--on-gold);
     }
 
     .btn-gold:hover {
@@ -507,7 +527,7 @@
       position: absolute;
       inset: 0;
       z-index: 1;
-      background: repeating-linear-insical(0deg, rgba(255, 255, 255, 0.02) 0 1px, transparent 1px 3px);
+      background: repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.02) 0 1px, transparent 1px 3px);
       pointer-events: none;
     }
 
@@ -536,7 +556,7 @@
     .hero-content p {
       max-width: 520px;
       font-size: 1.08rem;
-      color: rgba(245, 233, 220, 0.85);
+      color: var(--cream-soft);
       margin-bottom: 34px;
       line-height: 1.5;
     }
@@ -566,7 +586,7 @@
 
     .hero-social-proof .count {
       font-family: 'IBM Plex Mono', monospace;
-      color: #D4A853;
+      color: #FFF7E8;
     }
 
     .hero-actions {
@@ -583,7 +603,7 @@
       display: flex;
       align-items: center;
       gap: 10px;
-      color: rgba(245, 233, 220, 0.6);
+      color: var(--cream-soft);
       font-size: 0.75rem;
     }
 
@@ -669,7 +689,7 @@
     }
 
     .about p {
-      color: var(--cream-soft);
+      color: var(--text-secondary);
       font-size: 1.02rem;
       max-width: 480px;
     }
@@ -724,7 +744,7 @@
 
     .tag-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 22px;
     }
 
@@ -776,7 +796,7 @@
 
     .tag-card p {
       font-size: 0.88rem;
-      color: var(--cream-soft);
+      color: var(--text-secondary);
     }
 
     .gallery {
@@ -864,7 +884,7 @@
       font-size: 0.72rem;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      color: rgba(245,233,220,0.82);
+      color: var(--cream-soft);
       margin-top: 6px;
     }
 
@@ -1004,7 +1024,7 @@
       font-family: 'IBM Plex Mono', monospace;
       font-size: 0.68rem;
       letter-spacing: 0.08em;
-      color: rgba(245, 233, 220, 0.7);
+      color: var(--cream-soft);
       margin-top: 4px;
     }
 
@@ -1051,7 +1071,7 @@
     .faq-q .plus {
       font-family: 'IBM Plex Mono', monospace;
       font-size: 1.3rem;
-      color: #D4A853;
+      color: var(--gold-ink);
       transition: transform .3s ease;
       flex-shrink: 0;
     }
@@ -1068,7 +1088,7 @@
 
     .faq-a p {
       padding-bottom: 24px;
-      color: var(--cream-soft);
+      color: var(--text-secondary);
       max-width: 600px;
     }
 
@@ -1101,14 +1121,14 @@
     }
 
     .loc-info p {
-      color: rgba(245, 233, 220, 0.78);
+      color: var(--cream-soft);
       font-size: 0.95rem;
     }
 
     .loc-info .addr {
       font-family: 'IBM Plex Mono', monospace;
       font-size: 0.82rem;
-      color: #D4A853;
+      color: var(--gold-soft);
     }
 
     #loc-highlights {
@@ -1123,7 +1143,7 @@
       align-items: center;
       gap: 10px;
       font-size: 0.88rem;
-      color: rgba(245, 233, 220, 0.78);
+      color: var(--cream-soft);
     }
 
     .loc-highlight svg {
@@ -1239,7 +1259,7 @@
     }
 
     .contact-card p {
-      color: var(--cream-soft);
+      color: var(--text-secondary);
       font-size: 0.92rem;
     }
 
@@ -1260,7 +1280,7 @@
 
     footer {
       background: var(--cream-dark);
-      color: rgba(245, 233, 220, 0.75);
+      color: var(--cream-soft);
       padding: 40px 0 20px;
     }
 
@@ -1283,7 +1303,7 @@
     .foot-brand p {
       max-width: 280px;
       font-size: 0.86rem;
-      color: rgba(245, 233, 220, 0.55);
+      color: var(--cream-soft);
     }
 
     .foot-cols {
@@ -1297,7 +1317,7 @@
       font-size: 0.72rem;
       letter-spacing: 0.1em;
       text-transform: uppercase;
-      color: #D4A853;
+      color: var(--gold-soft);
       margin-bottom: 10px;
     }
 
@@ -1305,12 +1325,12 @@
       display: block;
       font-size: 0.86rem;
       margin-bottom: 6px;
-      color: rgba(245, 233, 220, 0.72);
+      color: var(--cream-soft);
       transition: color .2s;
     }
 
     .foot-col a:hover {
-      color: #D4A853;
+      color: var(--gold-soft);
     }
 
     .social-row {
@@ -1333,7 +1353,7 @@
     .social-row a:hover {
       background: #D4A853;
       border-color: #D4A853;
-      color: var(--cream-dark);
+      color: var(--on-gold);
     }
 
     .foot-bottom {
@@ -1341,7 +1361,7 @@
       justify-content: space-between;
       padding-top: 16px;
       font-size: 0.76rem;
-      color: rgba(245, 233, 220, 0.45);
+      color: var(--cream-soft);
       flex-wrap: wrap;
       gap: 8px;
     }
@@ -1440,7 +1460,7 @@
         transform: translateX(0);
       }
 
-      .nav-links a {
+      .nav-links a:not(.btn-gold) {
         color: var(--cream-soft) !important;
         font-size: 1.1rem;
       }
@@ -1705,7 +1725,7 @@
     }
 
     .testimonial-card .stars {
-      color: #D4A853;
+      color: var(--gold-ink);
       font-size: 1.2rem;
       margin-bottom: 12px;
       letter-spacing: 2px;
@@ -1720,7 +1740,7 @@
 
     .testimonial-card .author {
       font-size: 0.8rem;
-      color: var(--cream-soft);
+      color: var(--text-secondary);
       font-weight: 600;
     }
 
@@ -1757,12 +1777,12 @@
       </ul>
       <div class="nav-toggles">
         <button class="toggle-btn" id="theme-toggle" aria-label="Cambiar tema">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <svg id="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <circle cx="12" cy="12" r="5" />
             <path
               d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
           </svg>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;">
+          <svg id="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;">
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
           </svg>
         </button>
@@ -1841,7 +1861,7 @@
         <span class="amount mono" id="pricing-amount">Consultar</span>
         <span class="per" id="pricing-period">HECHO A MANO</span>
       </div>
-      <h2 id="pricing-title">Piezas únicas y cursos de cerámica para todos los niveles.</h2>
+      <h2 id="pricing-title">Piezas únicas de cerámica hechas a mano.</h2>
       <a href="#" class="btn btn-gold" id="pricing-cta" target="_blank" rel="noopener">Consultar por WhatsApp</a>
     </div>
   </section>
@@ -1896,7 +1916,7 @@
           <p id="foot-description">Decoraciones y regalitos hechos a mano en cerámica.</p>
           <div class="social-row" id="social-row"></div>
         </div>
-        <div class="foot-cols">
+        <div class="foot-cols" id="foot-cols">
           <div class="foot-col">
             <h4>Navegación</h4>
             <a href="#quienes-somos">Quiénes somos</a>
