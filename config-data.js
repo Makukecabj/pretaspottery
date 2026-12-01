@@ -91,41 +91,130 @@ window.__CONFIG = {
     "sections": [
       {
         "title": "Platos",
+        "cover": "fotos/platos/plato-hondo.jpeg",
         "images": [
-          { "src": "fotos/platos/plato-hondo.jpeg", "alt": "Plato hondo artesanal" },
-          { "src": "fotos/platos/platos-arg.jpeg", "alt": "Platos Argentina" },
-          { "src": "fotos/platos/platos-arg2.jpeg", "alt": "Platos artesanales" },
-          { "src": "fotos/platos/platos-argentina.jpeg", "alt": "Platos con diseño argentino" },
-          { "src": "fotos/platos/platos-cereales.jpeg", "alt": "Platos para cereales" },
-          { "src": "fotos/platos/platos-hondos2.jpeg", "alt": "Platos hondos" },
-          { "src": "fotos/platos/platos-hondos3.jpeg", "alt": "Platos hondos artesanales" },
-          { "src": "fotos/platos/fuente-tortas.jpeg", "alt": "Fuente para tortas" }
+          {
+            "src": "fotos/platos/plato-hondo.jpeg",
+            "alt": "Plato hondo artesanal"
+          },
+          {
+            "src": "fotos/platos/platos-arg.jpeg",
+            "alt": "Platos Argentina"
+          },
+          {
+            "src": "fotos/platos/platos-arg2.jpeg",
+            "alt": "Platos artesanales"
+          },
+          {
+            "src": "fotos/platos/platos-argentina.jpeg",
+            "alt": "Platos con diseño argentino"
+          },
+          {
+            "src": "fotos/platos/platos-cereales.jpeg",
+            "alt": "Platos para cereales"
+          },
+          {
+            "src": "fotos/platos/platos-hondos2.jpeg",
+            "alt": "Platos hondos"
+          },
+          {
+            "src": "fotos/platos/platos-hondos3.jpeg",
+            "alt": "Platos hondos artesanales"
+          },
+          {
+            "src": "fotos/platos/fuente-tortas.jpeg",
+            "alt": "Fuente para tortas"
+          }
         ]
       },
       {
         "title": "Juegos de té",
+        "cover": "fotos/te/kit-te.jpeg",
         "images": [
-          { "src": "fotos/te/kit-te.jpeg", "alt": "Kit de té en cerámica" },
-          { "src": "fotos/te/jarra-arg.jpeg", "alt": "Jarra artesanal" },
-          { "src": "fotos/te/jarra2.jpeg", "alt": "Jarra de cerámica" },
-          { "src": "fotos/te/kit-jarra-vajilla.jpeg", "alt": "Kit jarra y vajilla" },
-          { "src": "fotos/te/mantequera.jpeg", "alt": "Mantequera artesanal" },
-          { "src": "fotos/te/mantequera2.jpeg", "alt": "Mantequera de cerámica" },
-          { "src": "fotos/te/cafetera.jpeg", "alt": "Cafetera de cerámica" },
-          { "src": "fotos/te/cafetera2.jpeg", "alt": "Cafetera artesanal" }
+          {
+            "src": "fotos/te/kit-te.jpeg",
+            "alt": "Kit de té en cerámica"
+          },
+          {
+            "src": "fotos/te/jarra-arg.jpeg",
+            "alt": "Jarra artesanal"
+          },
+          {
+            "src": "fotos/te/jarra2.jpeg",
+            "alt": "Jarra de cerámica"
+          },
+          {
+            "src": "fotos/te/kit-jarra-vajilla.jpeg",
+            "alt": "Kit jarra y vajilla"
+          },
+          {
+            "src": "fotos/te/mantequera.jpeg",
+            "alt": "Mantequera artesanal"
+          },
+          {
+            "src": "fotos/te/mantequera2.jpeg",
+            "alt": "Mantequera de cerámica"
+          },
+          {
+            "src": "fotos/te/cafetera.jpeg",
+            "alt": "Cafetera de cerámica"
+          },
+          {
+            "src": "fotos/te/cafetera2.jpeg",
+            "alt": "Cafetera artesanal"
+          }
         ]
       },
       {
         "title": "Hornitos y saumerios",
+        "cover": "fotos/hornitos/saumerio-velas.jpeg",
         "images": [
-          { "src": "fotos/hornitos/saumerio-velas.jpeg", "alt": "Saumerio y velas" },
-          { "src": "fotos/hornitos/Lulu.jpeg", "alt": "Hornito Lulu" },
-          { "src": "fotos/hornitos/lulu2.jpeg", "alt": "Hornito artesanal" },
-          { "src": "fotos/hornitos/vaso-fernet.jpeg", "alt": "Vaso de fernet artesanal" },
-          { "src": "fotos/hornitos/vaso-fernet2.jpeg", "alt": "Vaso de fernet" },
-          { "src": "fotos/hornitos/colores-taller.jpeg", "alt": "Colores en el taller" },
-          { "src": "fotos/hornitos/Taller.jpeg", "alt": "Taller de cerámica" },
-          { "src": "fotos/hornitos/pigmentos.jpeg", "alt": "Pigmentos y esmaltes" }
+          {
+            "src": "fotos/hornitos/saumerio-velas.jpeg",
+            "alt": "Saumerio y velas"
+          },
+          {
+            "src": "fotos/hornitos/vaso-fernet.jpeg",
+            "alt": "Vaso de fernet artesanal"
+          },
+          {
+            "src": "fotos/hornitos/vaso-fernet2.jpeg",
+            "alt": "Vaso de fernet"
+          },
+          {
+            "src": "fotos/hornitos/florero.jpeg",
+            "alt": "Florero artesanal"
+          },
+          {
+            "src": "fotos/hornitos/navidaD.jpeg",
+            "alt": "Pieza navideña"
+          }
+        ]
+      },
+      {
+        "title": "Taller",
+        "cover": "fotos/hornitos/Taller.jpeg",
+        "images": [
+          {
+            "src": "fotos/hornitos/Taller.jpeg",
+            "alt": "Taller de cerámica"
+          },
+          {
+            "src": "fotos/hornitos/colores-taller.jpeg",
+            "alt": "Colores en el taller"
+          },
+          {
+            "src": "fotos/hornitos/Lulu.jpeg",
+            "alt": "Hornito Lulu"
+          },
+          {
+            "src": "fotos/hornitos/lulu2.jpeg",
+            "alt": "Hornito Lulu"
+          },
+          {
+            "src": "fotos/hornitos/pigmentos.jpeg",
+            "alt": "Pigmentos y esmaltes"
+          }
         ]
       }
     ],
@@ -191,8 +280,14 @@ window.__CONFIG = {
           "Find plates, tea sets, incense burners, and decorative pieces. We also make custom pieces and offer courses for those who want to discover the magic of clay."
         ],
         "photos": [
-          { "src": "fotos/platos/plato-hondo.jpeg", "alt": "Handmade ceramic plate" },
-          { "src": "fotos/hornitos/Taller.jpeg", "alt": "Pretas Pottery workshop" }
+          {
+            "src": "fotos/platos/plato-hondo.jpeg",
+            "alt": "Handmade ceramic plate"
+          },
+          {
+            "src": "fotos/hornitos/Taller.jpeg",
+            "alt": "Pretas Pottery workshop"
+          }
         ]
       },
       "gallery": {
@@ -201,41 +296,130 @@ window.__CONFIG = {
         "sections": [
           {
             "title": "Plates",
+            "cover": "fotos/platos/plato-hondo.jpeg",
             "images": [
-              { "src": "fotos/platos/plato-hondo.jpeg", "alt": "Handmade deep plate" },
-              { "src": "fotos/platos/platos-arg.jpeg", "alt": "Argentina plates" },
-              { "src": "fotos/platos/platos-arg2.jpeg", "alt": "Handmade plates" },
-              { "src": "fotos/platos/platos-argentina.jpeg", "alt": "Plates with Argentine design" },
-              { "src": "fotos/platos/platos-cereales.jpeg", "alt": "Cereal bowls" },
-              { "src": "fotos/platos/platos-hondos2.jpeg", "alt": "Deep plates" },
-              { "src": "fotos/platos/platos-hondos3.jpeg", "alt": "Handmade deep plates" },
-              { "src": "fotos/platos/fuente-tortas.jpeg", "alt": "Cake stand" }
+              {
+                "src": "fotos/platos/plato-hondo.jpeg",
+                "alt": "Handmade deep plate"
+              },
+              {
+                "src": "fotos/platos/platos-arg.jpeg",
+                "alt": "Argentina plates"
+              },
+              {
+                "src": "fotos/platos/platos-arg2.jpeg",
+                "alt": "Handmade plates"
+              },
+              {
+                "src": "fotos/platos/platos-argentina.jpeg",
+                "alt": "Plates with Argentine design"
+              },
+              {
+                "src": "fotos/platos/platos-cereales.jpeg",
+                "alt": "Cereal bowls"
+              },
+              {
+                "src": "fotos/platos/platos-hondos2.jpeg",
+                "alt": "Deep plates"
+              },
+              {
+                "src": "fotos/platos/platos-hondos3.jpeg",
+                "alt": "Handmade deep plates"
+              },
+              {
+                "src": "fotos/platos/fuente-tortas.jpeg",
+                "alt": "Cake stand"
+              }
             ]
           },
           {
             "title": "Tea sets",
+            "cover": "fotos/te/kit-te.jpeg",
             "images": [
-              { "src": "fotos/te/kit-te.jpeg", "alt": "Ceramic tea set" },
-              { "src": "fotos/te/jarra-arg.jpeg", "alt": "Handmade pitcher" },
-              { "src": "fotos/te/jarra2.jpeg", "alt": "Ceramic pitcher" },
-              { "src": "fotos/te/kit-jarra-vajilla.jpeg", "alt": "Pitcher and tableware set" },
-              { "src": "fotos/te/mantequera.jpeg", "alt": "Handmade butter dish" },
-              { "src": "fotos/te/mantequera2.jpeg", "alt": "Ceramic butter dish" },
-              { "src": "fotos/te/cafetera.jpeg", "alt": "Ceramic coffee pot" },
-              { "src": "fotos/te/cafetera2.jpeg", "alt": "Handmade coffee pot" }
+              {
+                "src": "fotos/te/kit-te.jpeg",
+                "alt": "Ceramic tea set"
+              },
+              {
+                "src": "fotos/te/jarra-arg.jpeg",
+                "alt": "Handmade pitcher"
+              },
+              {
+                "src": "fotos/te/jarra2.jpeg",
+                "alt": "Ceramic pitcher"
+              },
+              {
+                "src": "fotos/te/kit-jarra-vajilla.jpeg",
+                "alt": "Pitcher and tableware set"
+              },
+              {
+                "src": "fotos/te/mantequera.jpeg",
+                "alt": "Handmade butter dish"
+              },
+              {
+                "src": "fotos/te/mantequera2.jpeg",
+                "alt": "Ceramic butter dish"
+              },
+              {
+                "src": "fotos/te/cafetera.jpeg",
+                "alt": "Ceramic coffee pot"
+              },
+              {
+                "src": "fotos/te/cafetera2.jpeg",
+                "alt": "Handmade coffee pot"
+              }
             ]
           },
           {
             "title": "Incense burners & warmers",
+            "cover": "fotos/hornitos/saumerio-velas.jpeg",
             "images": [
-              { "src": "fotos/hornitos/saumerio-velas.jpeg", "alt": "Incense burner and candles" },
-              { "src": "fotos/hornitos/Lulu.jpeg", "alt": "Lulu warmer" },
-              { "src": "fotos/hornitos/lulu2.jpeg", "alt": "Handmade warmer" },
-              { "src": "fotos/hornitos/vaso-fernet.jpeg", "alt": "Handmade fernet cup" },
-              { "src": "fotos/hornitos/vaso-fernet2.jpeg", "alt": "Fernet cup" },
-              { "src": "fotos/hornitos/colores-taller.jpeg", "alt": "Workshop colors" },
-              { "src": "fotos/hornitos/Taller.jpeg", "alt": "Ceramic workshop" },
-              { "src": "fotos/hornitos/pigmentos.jpeg", "alt": "Pigments and glazes" }
+              {
+                "src": "fotos/hornitos/saumerio-velas.jpeg",
+                "alt": "Incense burner and candles"
+              },
+              {
+                "src": "fotos/hornitos/vaso-fernet.jpeg",
+                "alt": "Handmade fernet cup"
+              },
+              {
+                "src": "fotos/hornitos/vaso-fernet2.jpeg",
+                "alt": "Fernet cup"
+              },
+              {
+                "src": "fotos/hornitos/florero.jpeg",
+                "alt": "Handmade vase"
+              },
+              {
+                "src": "fotos/hornitos/navidaD.jpeg",
+                "alt": "Christmas piece"
+              }
+            ]
+          },
+          {
+            "title": "Workshop",
+            "cover": "fotos/hornitos/Taller.jpeg",
+            "images": [
+              {
+                "src": "fotos/hornitos/Taller.jpeg",
+                "alt": "Ceramic workshop"
+              },
+              {
+                "src": "fotos/hornitos/colores-taller.jpeg",
+                "alt": "Workshop colors"
+              },
+              {
+                "src": "fotos/hornitos/Lulu.jpeg",
+                "alt": "Lulu warmer"
+              },
+              {
+                "src": "fotos/hornitos/lulu2.jpeg",
+                "alt": "Lulu warmer"
+              },
+              {
+                "src": "fotos/hornitos/pigmentos.jpeg",
+                "alt": "Pigments and glazes"
+              }
             ]
           }
         ],
@@ -252,11 +436,26 @@ window.__CONFIG = {
         "cta_text": "Inquire on WhatsApp"
       },
       "faq": [
-        { "question": "What ceramic techniques do you teach?", "answer": "We work with hand modeling, wheel throwing, and decoration. We adapt to each student's level." },
-        { "question": "Do I need prior experience?", "answer": "No, courses are for all levels, from beginners to those looking to refine their techniques." },
-        { "question": "What materials are included?", "answer": "Clay, glazes, and basic tools are included. Additional pieces have an extra cost." },
-        { "question": "Do you make custom pieces?", "answer": "Yes, we create unique pieces based on your idea or design. Contact us on WhatsApp with no commitment." },
-        { "question": "How can I buy a piece?", "answer": "Browse our creations in the gallery and message us on WhatsApp to check availability and arrange delivery." }
+        {
+          "question": "What ceramic techniques do you teach?",
+          "answer": "We work with hand modeling, wheel throwing, and decoration. We adapt to each student's level."
+        },
+        {
+          "question": "Do I need prior experience?",
+          "answer": "No, courses are for all levels, from beginners to those looking to refine their techniques."
+        },
+        {
+          "question": "What materials are included?",
+          "answer": "Clay, glazes, and basic tools are included. Additional pieces have an extra cost."
+        },
+        {
+          "question": "Do you make custom pieces?",
+          "answer": "Yes, we create unique pieces based on your idea or design. Contact us on WhatsApp with no commitment."
+        },
+        {
+          "question": "How can I buy a piece?",
+          "answer": "Browse our creations in the gallery and message us on WhatsApp to check availability and arrange delivery."
+        }
       ],
       "trust_bar": [
         "Unique handmade pieces",
@@ -264,10 +463,26 @@ window.__CONFIG = {
         "Custom designs available"
       ],
       "amenities": [
-        { "title": "Handmade pieces", "description": "Plates, cups, pitchers and unique handmade objects.", "icon": "clay" },
-        { "title": "Custom designs", "description": "Personalized pieces made from your idea.", "icon": "gift" },
-        { "title": "Classes & courses", "description": "Learn modeling, wheel throwing, and ceramic decoration.", "icon": "group" },
-        { "title": "Made in workshop", "description": "Each piece goes through a handcrafted process from start to finish.", "icon": "kiln" }
+        {
+          "title": "Handmade pieces",
+          "description": "Plates, cups, pitchers and unique handmade objects.",
+          "icon": "clay"
+        },
+        {
+          "title": "Custom designs",
+          "description": "Personalized pieces made from your idea.",
+          "icon": "gift"
+        },
+        {
+          "title": "Classes & courses",
+          "description": "Learn modeling, wheel throwing, and ceramic decoration.",
+          "icon": "group"
+        },
+        {
+          "title": "Made in workshop",
+          "description": "Each piece goes through a handcrafted process from start to finish.",
+          "icon": "kiln"
+        }
       ],
       "footer": {
         "description": "Handmade ceramics crafted in Ayacucho, Buenos Aires.",
@@ -292,5 +507,4 @@ window.__CONFIG = {
       }
     ]
   }
-}
-;
+};

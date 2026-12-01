@@ -328,35 +328,73 @@ function render(c) {
         galleryEyebrow.style.display = '';
     }
 
-    lbItems = [];
     const sections = (g.sections && g.sections.length)
         ? g.sections
         : [{ title: '', images: g.images || [] }];
-
-    let galleryHtml = '';
-    sections.forEach(section => {
-        const imgs = section.images || [];
-        if (!imgs.length) return;
-        if (section.title) {
-            galleryHtml += `<h3 class="gallery-section-title reveal">${escapeHtml(section.title)}</h3>`;
-        }
-        galleryHtml += '<div class="gallery-grid">';
-        imgs.forEach(img => {
-            galleryHtml += `<div class="gallery-item reveal"><img src="${escapeHtml(img.src)}" alt="${escapeHtml(img.alt || '')}" loading="lazy"><div class="gallery-overlay"><span>${escapeHtml(img.alt || '')}</span></div></div>`;
-            lbItems.push({ type: 'image', src: img.src, alt: img.alt || '' });
-        });
-        galleryHtml += '</div>';
-    });
-
     const galleryContainer = el('gallery-sections') || el('gallery-grid');
-    if (galleryContainer) galleryContainer.innerHTML = galleryHtml;
+    const backLabel = currentLang === 'en' ? '← Back to sections' : '← Volver a secciones';
 
-    setTimeout(() => {
-        document.querySelectorAll('.gallery-item').forEach((item, i) => {
+    function renderGalleryCovers() {
+        lbItems = [];
+        if (!galleryContainer) return;
+        let html = '<div class="gallery-covers">';
+        sections.forEach((section, idx) => {
+            const imgs = section.images || [];
+            if (!imgs.length) return;
+            const cover = section.cover || imgs[0].src;
+            const coverAlt = imgs[0].alt || section.title || '';
+            html += `
+              <button class="gallery-cover reveal" data-section="${idx}" aria-label="${escapeHtml(section.title || 'Sección')}">
+                <img src="${escapeHtml(cover)}" alt="${escapeHtml(coverAlt)}" loading="lazy">
+                <div class="gallery-cover-overlay">
+                  <span class="gallery-cover-title">${escapeHtml(section.title || '')}</span>
+                  <span class="gallery-cover-count">${imgs.length} ${currentLang === 'en' ? 'photos' : 'fotos'}</span>
+                </div>
+              </button>`;
+        });
+        html += '</div>';
+        galleryContainer.innerHTML = html;
+        galleryContainer.querySelectorAll('.gallery-cover').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const idx = parseInt(btn.getAttribute('data-section'), 10);
+                renderGallerySection(idx);
+            });
+        });
+        if (window._revealObserver) {
+            galleryContainer.querySelectorAll('.reveal').forEach(elm => window._revealObserver.observe(elm));
+        }
+    }
+
+    function renderGallerySection(idx) {
+        const section = sections[idx];
+        if (!section || !galleryContainer) return;
+        const imgs = section.images || [];
+        lbItems = imgs.map(img => ({ type: 'image', src: img.src, alt: img.alt || '' }));
+        let html = `
+          <div class="gallery-section-view">
+            <div class="gallery-section-bar">
+              <button class="gallery-back" type="button">${backLabel}</button>
+              <h3 class="gallery-section-title active">${escapeHtml(section.title || '')}</h3>
+            </div>
+            <div class="gallery-grid">`;
+        imgs.forEach(img => {
+            html += `<div class="gallery-item reveal"><img src="${escapeHtml(img.src)}" alt="${escapeHtml(img.alt || '')}" loading="lazy"><div class="gallery-overlay"><span>${escapeHtml(img.alt || '')}</span></div></div>`;
+        });
+        html += '</div></div>';
+        galleryContainer.innerHTML = html;
+        galleryContainer.querySelector('.gallery-back').addEventListener('click', renderGalleryCovers);
+        galleryContainer.querySelectorAll('.gallery-item').forEach((item, i) => {
             item.style.cursor = 'pointer';
             item.addEventListener('click', () => openLightbox(i));
         });
-    }, 100);
+        if (window._revealObserver) {
+            galleryContainer.querySelectorAll('.reveal').forEach(elm => window._revealObserver.observe(elm));
+        }
+        const gallerySectionEl = document.getElementById('galeria');
+        if (gallerySectionEl) gallerySectionEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    renderGalleryCovers();
 
     el('pricing-amount').textContent = pr.amount || 'Consultar';
     el('pricing-period').textContent = pr.period || '';
