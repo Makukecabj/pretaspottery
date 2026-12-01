@@ -500,11 +500,12 @@ window.__CONFIG = {
         "description": "Decoraciones y regalitos hechos a mano en cerámica en Ayacucho, Buenos Aires.",
         "url": "https://pretaspottery.vercel.app/",
         "telephone": "+5492255412437",
-        "image": "https://pretaspottery.vercel.app/fotos/platos/plato-hondo.jpeg",
+        "image": "https://pretaspottery.vercel.app/fotos/Logo-circular.jpeg",
         "sameAs": [
           "https://www.instagram.com/pretaspottery/"
         ]
       }
     ]
-  }
+  },
+  "share_image": "fotos/Logo-circular.jpeg"
 };
