@@ -335,12 +335,28 @@ function render(c) {
     if (galleryEyebrow) galleryEyebrow.style.display = 'none';
     let galleryHtml = '';
     lbItems = [];
-    (g.images || []).forEach(img => {
+    const galleryImages = g.images || [];
+    galleryImages.forEach(img => {
         galleryHtml += `<div class="gallery-item reveal"><img src="${escapeHtml(img.src)}" alt="${escapeHtml(img.alt || '')}" loading="lazy"></div>`;
         lbItems.push({ type: 'image', src: img.src, alt: img.alt || '' });
     });
     // Videos removed from gallery - hero section uses the video background
     el('gallery-grid').innerHTML = galleryHtml;
+
+    let carouselHtml = '<div class="carousel-main"><div class="carousel-slides" id="carousel-slides">';
+    galleryImages.forEach((img, i) => {
+        carouselHtml += `<div class="carousel-slide${i === 0 ? ' active' : ''}" data-idx="${i}" role="button" tabindex="${i === 0 ? '0' : '-1'}" aria-hidden="${i === 0 ? 'false' : 'true'}"><img src="${escapeHtml(img.src)}" alt="${escapeHtml(img.alt || '')}" loading="lazy"></div>`;
+    });
+    carouselHtml += '</div>';
+    carouselHtml += '<button type="button" class="carousel-btn prev" id="carousel-prev" aria-label="Foto anterior">&#8249;</button>';
+    carouselHtml += '<button type="button" class="carousel-btn next" id="carousel-next" aria-label="Foto siguiente">&#8250;</button>';
+    carouselHtml += '<span class="carousel-counter" id="carousel-counter"></span>';
+    carouselHtml += '</div><div class="carousel-dots" id="carousel-dots"></div><div class="carousel-thumbs" id="carousel-thumbs">';
+    galleryImages.forEach((img, i) => {
+        carouselHtml += `<button type="button" class="carousel-thumb${i === 0 ? ' active' : ''}" data-idx="${i}" aria-label="Ver foto ${i + 1}"><img src="${escapeHtml(img.src)}" alt="" loading="lazy"></button>`;
+    });
+    carouselHtml += '</div>';
+    el('gallery-carousel').innerHTML = carouselHtml;
 
     setTimeout(() => {
         document.querySelectorAll('.gallery-item').forEach((item, i) => {
