@@ -174,6 +174,14 @@ window.__CONFIG = {
           {
             "src": "fotos/te/cafeteraa.jpeg",
             "alt": "Cafetera artesanal"
+          },
+          {
+            "src": "fotos/hornitos/vaso-fernet.jpeg",
+            "alt": "Vaso de fernet artesanal"
+          },
+          {
+            "src": "fotos/hornitos/vaso-fernet2.jpeg",
+            "alt": "Vaso de fernet"
           }
         ]
       },
@@ -186,24 +194,8 @@ window.__CONFIG = {
             "alt": "Saumerio y velas"
           },
           {
-            "src": "fotos/hornitos/Lulu.jpeg",
-            "alt": "Hornito Lulu"
-          },
-          {
-            "src": "fotos/hornitos/lulu2.jpeg",
-            "alt": "Hornito Lulu"
-          },
-          {
             "src": "fotos/hornitos/florero.jpeg",
             "alt": "Florero artesanal"
-          },
-          {
-            "src": "fotos/hornitos/vaso-fernet.jpeg",
-            "alt": "Vaso de fernet artesanal"
-          },
-          {
-            "src": "fotos/hornitos/vaso-fernet2.jpeg",
-            "alt": "Vaso de fernet"
           },
           {
             "src": "fotos/hornitos/navidaD.jpeg",
@@ -226,6 +218,14 @@ window.__CONFIG = {
           {
             "src": "fotos/hornitos/pigmentos.jpeg",
             "alt": "Pigmentos y esmaltes"
+          },
+          {
+            "src": "fotos/hornitos/Lulu.jpeg",
+            "alt": "Hornito Lulu"
+          },
+          {
+            "src": "fotos/hornitos/lulu2.jpeg",
+            "alt": "Hornito Lulu"
           }
         ]
       }
@@ -385,6 +385,14 @@ window.__CONFIG = {
               {
                 "src": "fotos/te/cafeteraa.jpeg",
                 "alt": "Handmade coffee pot"
+              },
+              {
+                "src": "fotos/hornitos/vaso-fernet.jpeg",
+                "alt": "Handmade fernet cup"
+              },
+              {
+                "src": "fotos/hornitos/vaso-fernet2.jpeg",
+                "alt": "Fernet cup"
               }
             ]
           },
@@ -397,24 +405,8 @@ window.__CONFIG = {
                 "alt": "Incense burner and candles"
               },
               {
-                "src": "fotos/hornitos/Lulu.jpeg",
-                "alt": "Lulu warmer"
-              },
-              {
-                "src": "fotos/hornitos/lulu2.jpeg",
-                "alt": "Lulu warmer"
-              },
-              {
                 "src": "fotos/hornitos/florero.jpeg",
                 "alt": "Handmade vase"
-              },
-              {
-                "src": "fotos/hornitos/vaso-fernet.jpeg",
-                "alt": "Handmade fernet cup"
-              },
-              {
-                "src": "fotos/hornitos/vaso-fernet2.jpeg",
-                "alt": "Fernet cup"
               },
               {
                 "src": "fotos/hornitos/navidaD.jpeg",
@@ -437,6 +429,14 @@ window.__CONFIG = {
               {
                 "src": "fotos/hornitos/pigmentos.jpeg",
                 "alt": "Pigments and glazes"
+              },
+              {
+                "src": "fotos/hornitos/Lulu.jpeg",
+                "alt": "Lulu warmer"
+              },
+              {
+                "src": "fotos/hornitos/lulu2.jpeg",
+                "alt": "Lulu warmer"
               }
             ]
           }
