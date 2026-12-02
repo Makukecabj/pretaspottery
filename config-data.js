@@ -45,7 +45,7 @@ window.__CONFIG = {
       "Hoy, cada pieza que sale de nuestro taller lleva un poquito de nosotros: dedicaci?n, creatividad y amor por los detalles.",
       "Creemos en lo hecho a mano, en la belleza de lo imperfecto y en esos objetos que, adem?s de acompa?ar lo cotidiano, cuentan una historia.",
       "Gracias por ser parte de este camino y elegir lo artesanal.",
-      "Tute & Mari ??"
+      "Tute & Mari"
     ],
     "photos": [
       {
@@ -281,7 +281,7 @@ window.__CONFIG = {
           "Today, every piece that leaves our workshop carries a little bit of us: dedication, creativity, and love for detail.",
           "We believe in handmade work, in the beauty of imperfection, and in those objects that, besides accompanying everyday life, tell a story.",
           "Thank you for being part of this journey and for choosing handmade.",
-          "Tute & Mari ??"
+          "Tute & Mari"
         ],
         "photos": [
           {
