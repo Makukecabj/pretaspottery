@@ -38,10 +38,14 @@ window.__CONFIG = {
   },
   "about": {
     "eyebrow": "Nuestra historia",
-    "title": "Piezas únicas, hechas con amor.",
+    "title": "Un proyecto que naci? de las ganas de crear.",
     "paragraphs": [
-      "En Pretas Pottery creamos cerámica artesanal en Ayacucho, Buenos Aires. Cada pieza es hecha a mano, con diseños originales y acabados cuidados que buscan acompañar tus momentos cotidianos.",
-      "Encontrá platos, juegos de té, hornitos, saumerios y piezas decorativas. También realizamos piezas personalizadas según tu idea o diseño."
+      "Somos Tute y Mari. Vivimos en distintos lugares, Villa Gesell y Ayacucho, pero nos encontramos en un mismo deseo: crear algo propio, hecho con nuestras manos y mucho coraz?n.",
+      "Hace seis a?os comenz? mi camino en la cer?mica, un mundo que poco a poco se convirti? en una pasi?n. Hace cuatro a?os decidimos darle vida a Pretas, un proyecto que naci? del entusiasmo por crear, compartir y transformar peque?as ideas en piezas ?nicas.",
+      "Hoy, cada pieza que sale de nuestro taller lleva un poquito de nosotros: dedicaci?n, creatividad y amor por los detalles.",
+      "Creemos en lo hecho a mano, en la belleza de lo imperfecto y en esos objetos que, adem?s de acompa?ar lo cotidiano, cuentan una historia.",
+      "Gracias por ser parte de este camino y elegir lo artesanal.",
+      "Tute & Mari ??"
     ],
     "photos": [
       {
@@ -84,7 +88,7 @@ window.__CONFIG = {
     "title": "Nuestras creaciones",
     "sections": [
       {
-        "title": "Platos",
+        "title": "Vajilla",
         "cover": "fotos/platos/plato-hondo.jpeg",
         "images": [
           {
@@ -101,7 +105,7 @@ window.__CONFIG = {
           },
           {
             "src": "fotos/platos/platos-argentina.jpeg",
-            "alt": "Platos con diseño argentino"
+            "alt": "Platos con dise?o argentino"
           },
           {
             "src": "fotos/platos/platos-cereales.jpeg",
@@ -118,16 +122,22 @@ window.__CONFIG = {
           {
             "src": "fotos/platos/fuente-tortas.jpeg",
             "alt": "Fuente para tortas"
-          }
-        ]
-      },
-      {
-        "title": "Juegos de té",
-        "cover": "fotos/te/kit-te.jpeg",
-        "images": [
+          },
+          {
+            "src": "fotos/platos/fuente.jpeg",
+            "alt": "Fuente artesanal"
+          },
+          {
+            "src": "fotos/platos/fuente2.jpeg",
+            "alt": "Fuente de cer?mica"
+          },
+          {
+            "src": "fotos/platos/fuente3.jpeg",
+            "alt": "Fuente de cer?mica artesanal"
+          },
           {
             "src": "fotos/te/kit-te.jpeg",
-            "alt": "Kit de té en cerámica"
+            "alt": "Kit de t? en cer?mica"
           },
           {
             "src": "fotos/te/jarra-arg.jpeg",
@@ -135,7 +145,7 @@ window.__CONFIG = {
           },
           {
             "src": "fotos/te/jarra2.jpeg",
-            "alt": "Jarra de cerámica"
+            "alt": "Jarra de cer?mica"
           },
           {
             "src": "fotos/te/kit-jarra-vajilla.jpeg",
@@ -147,25 +157,45 @@ window.__CONFIG = {
           },
           {
             "src": "fotos/te/mantequera2.jpeg",
-            "alt": "Mantequera de cerámica"
+            "alt": "Mantequera de cer?mica"
+          },
+          {
+            "src": "fotos/te/mantequera3.jpeg",
+            "alt": "Mantequera de cer?mica artesanal"
           },
           {
             "src": "fotos/te/cafetera.jpeg",
-            "alt": "Cafetera de cerámica"
+            "alt": "Cafetera de cer?mica"
           },
           {
             "src": "fotos/te/cafetera2.jpeg",
+            "alt": "Cafetera artesanal"
+          },
+          {
+            "src": "fotos/te/cafeteraa.jpeg",
             "alt": "Cafetera artesanal"
           }
         ]
       },
       {
-        "title": "Hornitos y saumerios",
+        "title": "Piezas decorativas",
         "cover": "fotos/hornitos/saumerio-velas.jpeg",
         "images": [
           {
             "src": "fotos/hornitos/saumerio-velas.jpeg",
             "alt": "Saumerio y velas"
+          },
+          {
+            "src": "fotos/hornitos/Lulu.jpeg",
+            "alt": "Hornito Lulu"
+          },
+          {
+            "src": "fotos/hornitos/lulu2.jpeg",
+            "alt": "Hornito Lulu"
+          },
+          {
+            "src": "fotos/hornitos/florero.jpeg",
+            "alt": "Florero artesanal"
           },
           {
             "src": "fotos/hornitos/vaso-fernet.jpeg",
@@ -176,12 +206,8 @@ window.__CONFIG = {
             "alt": "Vaso de fernet"
           },
           {
-            "src": "fotos/hornitos/florero.jpeg",
-            "alt": "Florero artesanal"
-          },
-          {
             "src": "fotos/hornitos/navidaD.jpeg",
-            "alt": "Pieza navideña"
+            "alt": "Pieza navide?a"
           }
         ]
       },
@@ -191,19 +217,11 @@ window.__CONFIG = {
         "images": [
           {
             "src": "fotos/hornitos/Taller.jpeg",
-            "alt": "Taller de cerámica"
+            "alt": "Taller de cer?mica"
           },
           {
             "src": "fotos/hornitos/colores-taller.jpeg",
             "alt": "Colores en el taller"
-          },
-          {
-            "src": "fotos/hornitos/Lulu.jpeg",
-            "alt": "Hornito Lulu"
-          },
-          {
-            "src": "fotos/hornitos/lulu2.jpeg",
-            "alt": "Hornito Lulu"
           },
           {
             "src": "fotos/hornitos/pigmentos.jpeg",
@@ -256,10 +274,14 @@ window.__CONFIG = {
       },
       "about": {
         "eyebrow": "Our story",
-        "title": "Unique pieces, made with love.",
+        "title": "A project born from the desire to create.",
         "paragraphs": [
-          "At Pretas Pottery we create handmade ceramics in Ayacucho, Buenos Aires. Each piece is crafted by hand, with original designs and careful finishes meant to accompany your everyday moments.",
-          "Find plates, tea sets, incense burners, and decorative pieces. We also make custom pieces based on your idea or design."
+          "We are Tute and Mari. We live in different places, Villa Gesell and Ayacucho, but we share the same desire: to create something of our own, made with our hands and lots of heart.",
+          "Six years ago my journey into ceramics began, a world that gradually became a passion. Four years ago we decided to bring Pretas to life, a project born from the excitement of creating, sharing, and transforming small ideas into unique pieces.",
+          "Today, every piece that leaves our workshop carries a little bit of us: dedication, creativity, and love for detail.",
+          "We believe in handmade work, in the beauty of imperfection, and in those objects that, besides accompanying everyday life, tell a story.",
+          "Thank you for being part of this journey and for choosing handmade.",
+          "Tute & Mari ??"
         ],
         "photos": [
           {
@@ -277,7 +299,7 @@ window.__CONFIG = {
         "title": "Our creations",
         "sections": [
           {
-            "title": "Plates",
+            "title": "Tableware",
             "cover": "fotos/platos/plato-hondo.jpeg",
             "images": [
               {
@@ -311,13 +333,19 @@ window.__CONFIG = {
               {
                 "src": "fotos/platos/fuente-tortas.jpeg",
                 "alt": "Cake stand"
-              }
-            ]
-          },
-          {
-            "title": "Tea sets",
-            "cover": "fotos/te/kit-te.jpeg",
-            "images": [
+              },
+              {
+                "src": "fotos/platos/fuente.jpeg",
+                "alt": "Handmade serving dish"
+              },
+              {
+                "src": "fotos/platos/fuente2.jpeg",
+                "alt": "Ceramic serving dish"
+              },
+              {
+                "src": "fotos/platos/fuente3.jpeg",
+                "alt": "Handmade ceramic serving dish"
+              },
               {
                 "src": "fotos/te/kit-te.jpeg",
                 "alt": "Ceramic tea set"
@@ -343,22 +371,42 @@ window.__CONFIG = {
                 "alt": "Ceramic butter dish"
               },
               {
+                "src": "fotos/te/mantequera3.jpeg",
+                "alt": "Handmade ceramic butter dish"
+              },
+              {
                 "src": "fotos/te/cafetera.jpeg",
                 "alt": "Ceramic coffee pot"
               },
               {
                 "src": "fotos/te/cafetera2.jpeg",
                 "alt": "Handmade coffee pot"
+              },
+              {
+                "src": "fotos/te/cafeteraa.jpeg",
+                "alt": "Handmade coffee pot"
               }
             ]
           },
           {
-            "title": "Incense burners & warmers",
+            "title": "Decorative pieces",
             "cover": "fotos/hornitos/saumerio-velas.jpeg",
             "images": [
               {
                 "src": "fotos/hornitos/saumerio-velas.jpeg",
                 "alt": "Incense burner and candles"
+              },
+              {
+                "src": "fotos/hornitos/Lulu.jpeg",
+                "alt": "Lulu warmer"
+              },
+              {
+                "src": "fotos/hornitos/lulu2.jpeg",
+                "alt": "Lulu warmer"
+              },
+              {
+                "src": "fotos/hornitos/florero.jpeg",
+                "alt": "Handmade vase"
               },
               {
                 "src": "fotos/hornitos/vaso-fernet.jpeg",
@@ -367,10 +415,6 @@ window.__CONFIG = {
               {
                 "src": "fotos/hornitos/vaso-fernet2.jpeg",
                 "alt": "Fernet cup"
-              },
-              {
-                "src": "fotos/hornitos/florero.jpeg",
-                "alt": "Handmade vase"
               },
               {
                 "src": "fotos/hornitos/navidaD.jpeg",
@@ -389,14 +433,6 @@ window.__CONFIG = {
               {
                 "src": "fotos/hornitos/colores-taller.jpeg",
                 "alt": "Workshop colors"
-              },
-              {
-                "src": "fotos/hornitos/Lulu.jpeg",
-                "alt": "Lulu warmer"
-              },
-              {
-                "src": "fotos/hornitos/lulu2.jpeg",
-                "alt": "Lulu warmer"
               },
               {
                 "src": "fotos/hornitos/pigmentos.jpeg",
